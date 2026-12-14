@@ -1,0 +1,11 @@
+//General Ledger Reports.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Cash/Bank Book   |#classPath+"/login?screen=*jspcrystal acledcashdaily(xdivision=.,xdate=From Date,xdate=To Date,xacc=Account=, xsub=Subaccount,xyearcombo=Year,xviewtype=Preview Type)"
+Date Wise Accounts Ledger  |#classPath+"/login?screen=*jspcrystal acleddaily(xdivision=.,xdate=From Date,xdate=To Date,xacc=Account=, xsub=Subaccount,xyearcombo=Year,xviewtype=Preview Type)"
+Monthly Account Ledger      |#classPath+"/login?screen=*jspcrystal acledm(xdivision=., xyearcombo=Year=,xpercombo=Period=,xacc=Account=,xsub=Subaccount,xviewtype=Preview Type)"
+Annual Ledger       |#classPath+"/login?screen=*jspcrystal acledasub(xdivision=., xyearcombo=Year=,xpercombo=Period=,xacc=Account=,xsub=Subaccount,xviewtype=Preview Type)"
+
+
+

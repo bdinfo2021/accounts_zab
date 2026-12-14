@@ -1,0 +1,16 @@
+//General Ledger.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+//Master                           |#classPath+"/login?menu=acmst"
+//Voucher Entry                    |#classPath+"/login?screen=acheader"
+//Voucher Approved by DF 			 |#classPath+"/login?screen=acheaderappdf"
+//Voucher Post 					 |#classPath+"/login?screen=acheaderpost"
+//Voucher Entry  (On Process)                 |#classPath+"/login?screen=0"
+Voucher Entry                    |#classPath+"/login?screen=acheadergenerals"			|ac     |      |gl.png|210
+Student Interfaces        |#classPath+"/login?screen=actostcollis"            	|ac     |      |management.png|210
+Collection Transfers    |#classPath+"/login?screen=actostcolltransferbydates"	|ac     |      |hrm.png|210
+//Voucher Entry                    |#classPath+"/login?screen=acheaders"			|ac     |      |gl.png|210
+Reports                          |#classPath+"/login?menu=acreport"
+//-------------------------------------------------------------------
+

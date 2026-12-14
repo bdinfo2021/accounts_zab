@@ -1,0 +1,14 @@
+product ZAB ERP
+
+table actostcolli
+  caption "Account Balance"
+  columns  ztime,zutime,zauserid,zuuserid, zid, xyear,xper,xtype,~
+           xcampus,xpaymenttype,xpaymentmode,xaccdr,xsubdr,xacccr,xsubcr,xaccvat,xsubvat,xaccfine,xsubfine
+
+
+  primary key zid,xtype,xcampus,xpaymenttype,xpaymentmode
+
+  foreign key
+        zid references zbusiness.zid
+  end foreign key
+end table

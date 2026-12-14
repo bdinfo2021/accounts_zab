@@ -1,0 +1,34 @@
+//Administration.menu
+//---------------------------------------------------------------------------------------
+option                  	|action                                          
+//---------------------------------------------------------------------------------------
+Accounts Ledger  |#classPath+"/login?screen=*jspcrystal acleddailys(xdivision=.,xdate=From Date,xdate=To Date,xacc=Account=, xsubcombo=Subaccount,xyearcombo=Year,xviewtype=Preview Type)"    |ca     |      |inventory.png|210
+
+//Master Setup (Admin)           	|#classPath+"/login?menu=cacodes"               
+//System Administration   	|#classPath+"/login?menu=Setup"                
+//Send SMS                	|#classPath+"/login?screen=opsms"     |ar     |      |150
+//Invoice Handling
+//Invoice Entry (Admin)           |#classPath+"/login?screen=opdoheaderadmin"
+//Invoice Entry (Arc)           |#classPath+"/login?screen=opdoheaderarc"
+//Error Handling
+//Sales_Error Handling (User)          |#classPath+"/login?menu=invupdate"
+//Transfer Chalan Delete (Admin)	   	|#classPath+"/login?screen=imtoralldelete"
+//Sales_Error Handling (Admin)	   	|#classPath+"/login?screen=opopeninvfin"
+//Error Reports           	|#classPath+"/login?menu=errorreport" 
+//MR Handling
+//Invoice Entry (Admin)           |#classPath+"/login?screen=opdoheaderadmin"
+//MR Update (Arc)           |#classPath+"/login?screen=arcascreditarc"
+//Customer Transfer (D2D)     |#classPath+"/login?screen=arcrcustrans"
+//Invoice Transfer (D2D)	   	|#classPath+"/login?screen=arcroutdoprcs"
+	//TRN Transfer               |#classPath+"/login?screen=trntransfer"
+//-------- Record Keeping --------
+//Problematic Issue		|#classPath+"/login?screen=arprobissue"
+//Reports   
+//Codes & Parameter                |#classPath+"/login?menu=picodes"
+//-------------------------------------------------------------------
+//Codes                            |#classPath+"/login?menu=codes"
+//Users                            |#classPath+"/login?menu=users"
+//Logs                             |#classPath+"/login?menu=logs"
+//The Business                     |#classPath+"/login?screen=zbusiness"
+//DATABASE Backup (Admin)            |#classPath+"/login?screen=zabdbbackup" 
+

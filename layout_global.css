@@ -1,0 +1,225 @@
+#archive {
+	POSITION: relative
+}
+#error {
+	POSITION: relative
+}
+#about {
+	POSITION: relative
+}
+#listening {
+	POSITION: relative
+}
+#referrers {
+	POSITION: relative
+}
+#home {
+	POSITION: relative
+}
+#post {
+	POSITION: relative
+}
+#news {
+	POSITION: relative
+}
+#search {
+	POSITION: relative
+}
+#music {
+	POSITION: relative
+}
+#blog {
+	MARGIN: 0px 2.5%; WIDTH: 47.25%
+}
+#home #blog {
+	MARGIN: 0px 2.5%; WIDTH: 47.25%
+}
+#home #blog H2 {
+	MARGIN-LEFT: 5.29%; MARGIN-RIGHT: 5.29%
+}
+#home #blog UL.entry {
+	MARGIN-LEFT: 5.29%; MARGIN-RIGHT: 5.29%
+}
+#home #blog P.permalink {
+	MARGIN-LEFT: 5.29%; MARGIN-RIGHT: 5.29%
+}
+#home #blog .nav P {
+	MARGIN-LEFT: 5.29%; MARGIN-RIGHT: 5.29%
+}
+#results {
+	MARGIN-LEFT: 2.5%; MARGIN-RIGHT: 2.5%; WIDTH: 60%
+}
+#content {
+	MARGIN-LEFT: 2.5%; MARGIN-RIGHT: 2.5%; WIDTH: 60%
+}
+#post #blog {
+	MARGIN-LEFT: 2.5%; MARGIN-RIGHT: 2.5%; WIDTH: 60%
+}
+#index {
+	MARGIN: 0px 2.5%
+}
+#results TABLE {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#results H2 {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#results P {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#results LI {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#about DT {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content TABLE {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content H3 {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content H2 {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content OL {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content UL {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#content P {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#post #blog H2 {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#post #blog UL.entry {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+UL#comments {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#post #blog P.permalink {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#post #blog .nav P {
+	MARGIN-LEFT: 4.17%; MARGIN-RIGHT: 4.17%
+}
+#title {
+	MARGIN: 4px  0px 0px 0px 2.5%  1.5em
+}
+#title P {
+	MARGIN: 0px 2.63%
+}
+#error FORM {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#search FORM {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#bookmarks {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#features {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#post FORM {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#act {
+	MARGIN: 0px 0px 50px; POSITION: absolute; TOP: 0px
+}
+#features {
+	RIGHT: 25.75%; WIDTH: 21.75%
+}
+#bookmarks {
+	RIGHT: 2.5%; WIDTH: 21.75%
+}
+#archive #act {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#error FORM {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#about #act {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#search FORM {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#news #act {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#music #act {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#post FORM {
+	RIGHT: 2.5%; WIDTH: 32.5%
+}
+#features H2 {
+	MARGIN-LEFT: 5.74%; MARGIN-RIGHT: 5.74%
+}
+#features P {
+	MARGIN-LEFT: 5.74%; MARGIN-RIGHT: 5.74%
+}
+#features DL {
+	MARGIN-LEFT: 5.74%; MARGIN-RIGHT: 5.74%
+}
+#bookmarks H2 {
+	MARGIN-LEFT: 5.74%; MARGIN-RIGHT: 5.74%
+}
+#bookmarks UL {
+	MARGIN-LEFT: 5.74%; MARGIN-RIGHT: 5.74%
+}
+#error FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#error FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#act FORM UL {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#act FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#act FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#music FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#music FIELDSET {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#music #browse UL {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#music FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#search FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#search FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#news FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#news FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#post FORM H2 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#post FORM P {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#post FORM H3 {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}
+#post FORM UL {
+	MARGIN-LEFT: 7.69%; MARGIN-RIGHT: 7.69%
+}

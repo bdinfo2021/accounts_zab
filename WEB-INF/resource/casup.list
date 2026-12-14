@@ -1,0 +1,11 @@
+     list casup
+        table cacus
+        order xcus
+        select "((xcus like '%"+zvalue+"%' or xorg like '%"+zvalue+"%') and xtype not in('Customer','Buyer'))"
+        rows 10
+		searchselect "xtype not in('Customer','Buyer')"
+        objects xcus attrib(link "abc" embed onclick="return updateParent(this:'')"), ~
+                xorg,xmadd
+     end list
+
+

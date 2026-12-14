@@ -1,0 +1,27 @@
+//General Accounts Master.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Chart of Accounts                |#classPath+"/login?screen=acmst"
+Account Group                    |#classPath+"/login?screen=achrc1"
+Year End Processing              |#classPath+"/login?screen=acyearend"
+
+//Year End Processing            |#classPath+"/login?screen=acyearendbr"
+Posting                        |#classPath+"/login?screen=acpost"
+UnPosting                      |#classPath+"/login?screen=acunpost"
+Posting By Date                |#classPath+"/login?screen=acpostdate"
+//UnPosting By Date              |#classPath+"/login?screen=acunpostdate"
+//Opening Balances               |#classPath+"/login?screen=acheaderob"
+//Account Balances               |#classPath+"/login?screen=acbal"
+AC Defaults                      |#classPath+"/login?screen=acdef"
+Student Interface        |#classPath+"/login?screen=actostcolli"            	|ac     |      |management.png|210
+GL Codes & Parameter             |#classPath+"/login?menu=accodes"				|ac     |      |master_setup.png|210
+Chart of Account Serial          |#classPath+"/login?screen=acgroup"
+//Product Group Update          	 |#classPath+"/login?screen=acgroup"
+	//Department                       |#classPath+"/login?screen=xcodesdept"
+	//Payroll Transaction Type         |#classPath+"/login?screen=xcodestrntype"
+	//Payroll To Gl Interface          |#classPath+"/login?screen=pdtogli"
+	//PO To GL Interface               |#classPath+"/login?screen=potoapi"
+	//AR Interface                     |#classPath+"/login?screen=optoari"
+//-------------------------------------------------------------------
+

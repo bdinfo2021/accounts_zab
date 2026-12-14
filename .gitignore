@@ -1,0 +1,30 @@
+# Compiled Java classes
+WEB-INF/classes/**/*.class
+
+# JAR files in lib (large binary dependencies)
+# Uncomment next line if you want to exclude JARs:
+# WEB-INF/lib/*.jar
+
+# Crystal Reports runtime cache
+crystalreportviewers/
+
+# Tomcat work/temp files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.eclipse/
+*.iml
+.classpath
+.project
+.settings/
+
+# Backup files
+*.bak
+*.orig

@@ -1,0 +1,76 @@
+screen acpost
+
+     caption "Posting"
+     sections form one,  jscript myscript
+
+
+
+     form one
+        caption "P<ACRONYM>osting</ACRONYM>"
+        return "login"
+        layout 2
+    	  pstyle 3
+
+        objects Post,"<p>" ,~
+		             xyearcombo,xpercombo,~
+                 xfvoucher,xtvoucher
+				 
+      field xfvoucher
+		attrib local
+		display text
+		caption From Voucher
+	end field
+
+      field xtvoucher
+		attrib local
+		display text
+		default "z"
+		caption To Voucher
+	end field
+
+
+       field dummy
+         caption
+         display constant
+       end field
+
+       field fper
+         caption Period
+         display text
+       end field
+
+       field xpercombo
+         caption Month
+       end field
+	   
+       field ftrn
+         caption From Trn.
+         display text
+	   pick list ftrn	
+       end field
+
+       field ttrn
+         caption To Trn.
+         display text
+         default "z"
+	   pick list ttrn	
+       end field
+	
+       field post
+         event after
+//            class gltrn(acPost{xyear,xper,ftrn,ttrn})
+            set temp = #spsql(sp_acPost,#id,#user,xyearcombo,xpercombo,xfvoucher,xtvoucher)
+//			print "<font size=+1 color=red>Voucher No "+voucher+" Created</font>"
+         end event
+       end field
+	   
+        embed onsubmit="submitit(this)"
+     end form
+
+     jscript myscript
+
+     end jscript
+
+
+
+end screen

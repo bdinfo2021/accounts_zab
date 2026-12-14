@@ -1,0 +1,17 @@
+adminupdate.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Store Requisition Update			|#classPath+"/login?screen=moreqheaderadmin"
+Work Requisition Update				|#classPath+"/login?screen=mowrheaderadmin"
+PR / JN Update Update		        |#classPath+"/login?screen=poreqheaderserviceadmin"
+Conveyance Form Update		        |#classPath+"/login?screen=acconveyancehadmin"
+PO/WO Update		        |#classPath+"/login?screen=poordheadercashadmin"
+Advance & Adjustment Update (C&F)	|#classPath+"/login?screen=opcashadvheaderadmin"
+Inventory Update 					|#classPath+"/login?screen=imtrnreadmin"
+Signatory Change 					|#classPath+"/login?screen=pdempsign"
+Audit Trial							|#classPath+"/login?screen=*jspcrystal audittrial(xcommand=Action Type,xdegree=1st Param,xdegree=2nd Param)"
+Hold Up Item						|#classPath+"/login?screen=posritempending"
+//Leave Cancel Admin 				|#classPath+"/login?screen=pdleavecanceladmin"
+//-------------------------------------------------------------------
+

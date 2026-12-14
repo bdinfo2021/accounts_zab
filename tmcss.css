@@ -1,0 +1,281 @@
+#topstrip{
+	BACKGROUND: #8c6e41; BORDER-BOTTOM: #735a34 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+#nav {
+	BACKGROUND: #af8951; BORDER-BOTTOM: #8c6e41 1px solid; BORDER-TOP: #bfa174 1px solid; HEIGHT: 30px; WIDTH: 100%
+}
+#botstrip{
+	BACKGROUND: #bfa174; BORDER-BOTTOM: #af8951 1px solid; BORDER-TOP: #cfb997 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+#botstrip SPAN{
+	POSITION:relative;LEFT:4
+}
+
+.listtableoff{
+  POSITION:relative;TOP:80
+}
+
+BODY {
+	BACKGROUND: #dfd0ba fixed; COLOR: #333; FONT-SIZE: 83.33%; MARGIN: 0px; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+
+FORM {
+	FONT-SIZE: 0.8em; Arial, Verdana, Helvetica, sans-serif
+}
+
+#title {
+	MARGIN: 0px 1% 1.0em
+}
+#title {
+	BACKGROUND: #efe8dd
+}
+#title {
+	BORDER-BOTTOM: #cfb997 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#title {
+	PADDING-BOTTOM: 0em; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0em
+}
+#table3 {
+	FONT-FAMILY: Arial,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#stable INPUT.textbox {//
+	FONT-FAMILY: Arial,Garamond,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.1em
+}
+.trntextbox {//
+	BACKGROUND:#EFE8DD; FONT-FAMILY: Arial,Garamond,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.10em
+}
+.combobox {//
+	BACKGROUND:#EFE8DD; FONT-FAMILY: "Arial",Georgia,Garamond,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.10em
+}
+#stable {     //#cfb997
+	BACKGROUND: black; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#stable {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+#stable H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+
+#stable span H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 2.1em; TEXT-INDENT: -0.12em
+}
+
+#sbutton {
+	FONT-FAMILY: "Arial",Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+
+#sbutton INPUT.button {
+	BACKGROUND: #cfb997; COLOR: #8c6e41;FONT-VARIANT: small-caps;  FONT-FAMILY:"Arial",Georgia; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+#sbutton INPUT.fbutton {
+	BACKGROUND: #cfb997; COLOR: #8c6e41;FONT-VARIANT: small-caps;  FONT-FAMILY:"Arial",Georgia; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+
+
+INPUT {
+	BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 1px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: "Arial",verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+.textbox {// DISPLAY:block;
+	BACKGROUND: #efe8dd;
+}
+#stable INPUT.textbox { // DISPLAY:block;//WIDTH:100%
+	BACKGROUND: #efe8dd;
+}
+
+INPUT.fbutton {
+	BACKGROUND: #cfb997; COLOR: #8c6e41; FONT-WEIGHT: bold; HEIGHT: 1.75em; WIDTH: 10em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+INPUT.button {
+	BACKGROUND: #cfb997; COLOR: #8c6e41; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+
+H1 {
+	FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.5em; FONT-WEIGHT: normal; PADDING-BOTTOM: 0.3em; TEXT-INDENT: -0.55em
+}
+H2 {
+	 FONT-FAMILY: "Arial",lucida sans, Verdana, sans-serif; FONT-SIZE: 1.1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em; TEXT-INDENT: -0.75em
+}
+
+#table2 {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#table2 {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+#table2{
+POSITION: relative; TOP: 0px;left:45px
+}
+#table3 {
+POSITION: relative; TOP: 0px;left:10px
+}
+#table3 H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+#table3 SPAN H2{
+	 FONT-FAMILY: Arial,Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.5em;
+}
+H31 {
+	COLOR:#cfb997; FONT-FAMILY: Arial,lucida sans, Garamond,Verdana, sans-serif; FONT-SIZE: 1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 1.8em; TEXT-INDENT: -0.82em
+}
+#table2 H3 {
+	FONT-FAMILY: Arial,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#table2 H3 {
+	FONT-WEIGHT: bold; MARGIN: 0px; TEXT-INDENT: 0px
+}
+#table2 H3 {
+	MARGIN-LEFT: 20
+}
+#table2 UL {
+	MARGIN-LEFT:12
+}
+
+#leftdiv H3 {
+	FONT-FAMILY: "Arial",Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#leftdiv H3 {
+	FONT-WEIGHT: bold; MARGIN: 0px; TEXT-INDENT: 0px
+}
+#leftdiv H3 {
+	MARGIN-LEFT: 20
+}
+#leftdiv UL {
+	MARGIN-LEFT:12
+}
+
+UL {
+	MARGIN-BOTTOM: 1em; MARGIN-LEFT: 0px; MARGIN-TOP: 1em; PADDING-LEFT: 0px
+}
+#table2 LI {
+	FONT-FAMILY: "Arial",Verdana, sans-serif; FONT-WEIGHT:regular; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.58em
+}
+#leftdiv LI {
+	FONT-FAMILY: "Arial",Verdana, sans-serif; FONT-WEIGHT:regular; FONT-SIZE: 0.6em; LINE-HEIGHT: 1.58em
+}
+LI {
+	MARGIN-LEFT: 1.5em; PADDING-LEFT: 0px
+}
+UL LI {
+	LIST-STYLE: square url(/images/bullet.gif)
+}
+LI {
+	FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.5em
+}
+LI {
+	LIST-STYLE: inside; TEXT-INDENT: -1.5em
+}
+LI LABEL {
+	FLOAT: left; WIDTH: 13.5em
+}
+
+
+#1block{
+POSITION: relative; left:8px
+}
+#1block {
+	BACKGROUND: #efe8dd
+}
+#1block {
+	BORDER-BOTTOM: 10px; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#footer {
+	CLEAR: both; COLOR: #808080; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 0.8em; PADDING-BOTTOM: 0.5em; PADDING-LEFT: 2.7%; PADDING-RIGHT: 2.5%; PADDING-TOP: 4em
+}
+.retmain {
+  FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-WEIGHT: regular; FONT-SIZE: .9em; LINE-HEIGHT: 1.5em
+}
+b {
+	COLOR: #8c6e41; FONT-WEIGHT: bold;
+}
+ACRONYM {
+	FONT-VARIANT: small-caps; TEXT-TRANSFORM: lowercase;
+}
+A {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+.menulist {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+.add {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+A:link {
+	TEXT-DECORATION: none
+}
+A:visited {
+	TEXT-DECORATION: none
+}
+A:active {
+	TEXT-DECORATION: underline
+}
+A:hover {
+	TEXT-DECORATION: underline
+}
+
+SPAN.p2{//#8c6e41
+  COLOR:#BDBDBD; FONT: bold italic 20px "Arial",Lucida Bright,Georgia,Monotype Corsiva, sans-serif
+}
+
+#numcomments {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-TOP: 1 em; PADDING-BOTTOM: 0em; PADDING-TOP: 0em; MARGIN-BOTTOM: 0.2em;
+}
+#numcomments H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+.caption  {
+	 COLOR:white; FONT-VARIANT: small-caps; FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-WEIGHT:bold; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.5em;
+}
+.sheader {
+	 COLOR:white; FONT-VARIANT: small-caps; FONT-FAMILY: "Arial Black",Garamond,Monotype Corsiva,; FONT-SIZE: 1.7em; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em;
+}
+
+
+.p1 {
+	BACKGROUND: #cfb997; COLOR:white; FONT-VARIANT: small-caps; FONT-FAMILY: "Arial", lucidabright, Georgia, serif; FONT-WEIGHT:bold; FONT-SIZE: 1.0em; LINE-HEIGHT: 1.5em;
+}
+
+.value {
+	COLOR:white; FONT-FAMILY: "Arial", Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 0.8em; FONT-WEIGHT: bold;
+}
+.logh {
+	COLOR:white; FONT: bold italic 12px "Arial",  Georgia, Tahoma,Verdana, Helvetica, sans-serif;
+}
+.err {
+	COLOR:red; FONT-FAMILY: "Arial", Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 1.2em; FONT-WEIGHT: bold;
+}
+.field {
+	COLOR:black; FONT-FAMILY: "Arial", Tahoma, Verdana, Helvetica, sans-serif; FONT-SIZE: 0.8em;
+}
+.p {
+	FONT-FAMILY: "Arial", verdana,Georgia, Comic Sans MS; FONT-SIZE: 0.8em; FONT-WEIGHT: bold;
+}
+.sb {
+	COLOR: black; FONT-FAMILY: Arial, Verdana, Helvetica, sans-serif;FONT-SIZE: 0.8em; TEXT-DECORATION: underline;
+}
+.m {
+	COLOR: white;FONT: 23px Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.bl {
+	COLOR: black; FONT: bold 16px Arial,Comic Sans MS, Tahoma,Verdana, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.lh {
+	FONT-VARIANT: small-caps; FONT-FAMILY: "Arial",Georgia,Garamond,Verdana, Helvetica, sans-serif; FONT-SIZE: 0.8em; FONT-WEIGHT:bold;
+}
+.lc {
+	FONT-VARIANT: small-caps; COLOR:white;FONT-FAMILY: Arial Black,Tahoma,Arial, Verdana, Helvetica, sans-serif; FONT-SIZE: 0.8em ; FONT-WEIGHT:bold; TEXT-DECORATION: none
+}
+.info {
+	COLOR:white;FONT-FAMILY: Arial Black,Tahoma,Arial, Verdana, Helvetica, sans-serif; FONT-SIZE: 1.2em ; TEXT-DECORATION: none
+}
+
+.srepH1 {
+	FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.5em; FONT-WEIGHT: normal; PADDING-BOTTOM: 0em; TEXT-INDENT: -0.55em
+}
+.portlabel{
+	FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1.5em; FONT-WEIGHT:bold ;
+}
+.port{
+	FONT-FAMILY: "Arial",Lucida Bright, lucidabright, Georgia, serif; FONT-SIZE: 1em; FONT-WEIGHT:bold ;
+}
+

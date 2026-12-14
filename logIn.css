@@ -1,0 +1,341 @@
+/*@import 'http://fonts.googleapis.com/css?family=Open+Sans:300&subset=latin,greek-ext,cyrillic-ext,greek,vietnamese,cyrillic,latin-ext';
+*/
+/*
+.topscreen{
+  BACGROUND:#18bb50b; height:10;
+}
+*/
+.reportdiv{
+  POSITION:relative;
+  LEFT:3px;
+}
+.topproduct{
+	FONT:bold 35px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	PADDING-LEFT: 6px;
+	color:white;
+	text-shadow: 5px 5px 5px #000000;
+}	
+.fcomname{
+	FONT:bold 35px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	PADDING-LEFT: 6px;
+	color:#000000;
+	text-shadow: 5px 5px 5px #000000;
+}	
+.topsoftname{
+	FONT:bold 18px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	PADDING-LEFT: 6px;
+	color:white;
+	1position:absolute;
+	1top:12px;
+	1text-shadow: 5px 5px 5px #000000;
+}	
+.topcompname{
+	FONT:bold 32px ElegansScriptSSK,Kunstler Script,Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+}	
+BODY {
+	BACKGROUND:#FFFF;
+}
+.trntextbox {
+	FONT-FAMILY:Candara, Arial Narrow,Arial,Garamond,Verdana, sans-serif;
+	FONT-SIZE: 12px; 
+}
+.combobox {
+	FONT-FAMILY:Candara, Arial Narrow,Arial,Garamond,Verdana, sans-serif;
+	FONT-SIZE: 12px; 
+}
+.textbox {
+	FONT-FAMILY: Arial,Arial Narrow, Tahoma, Verdana, Helvetica, sans-serif; 
+	FONT-SIZE: 12px 
+}
+.textbox {
+	border-left:2px solid gray;
+	border-right:2px solid #dadada;
+	border-top:2px solid gray;
+	border-bottom:2px solid #dadada; 
+}
+.fronttextbox {
+	border-left:1px solid gray;
+	border-right:1px solid #dadada;
+	border-top:1px solid gray;
+	border-bottom:1px solid #dadada; 
+	FONT-SIZE: 15px 
+}
+.frontbut{
+	FONT:Bold 13px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	COLOR:#FFFFFF;
+	WIDTH:265px;
+	border-right:.02cm solid blue;
+	border-bottom:.02cm solid blue;
+	border-top:.02cm solid blue;
+	border-left:.02cm solid blue;
+	border-radius:2px;
+	BACKGROUND:#0480ba;	
+	padding:10px 10px 10px 10px;
+}
+
+.captiontd {
+	PADDING-top: 2px;
+	PADDING-bottom: 2px;
+}	
+.fieldtd {
+	PADDING-LEFT: 5px;
+	PADDING-bottom: 0px;
+	padding-right:5px;
+}	
+.fieldtd {
+	border-left:.01cm solid white;
+	border-right:.01cm solid white;
+	border-top:.01cm solid white;
+	border-bottom:.01cm solid white; 
+	1BACKGROUND:#ecf5fb;
+}	
+.prdobs{
+	 COLOR:#000000; 
+	 FONT-FAMILY: Arial,comic sans ms bold,Lucida Bright, lucidabright, Georgia, serif; 
+	 FONT-WEIGHT:normal; 
+	 FONT-SIZE: 30px; 
+ 	 position:relative;
+	 left:10
+}
+.softOBS{
+  COLOR:#000000; 
+  FONT: 24px Arial Rounded MT Bold,Arial Narrow,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;position:relative;left:8;
+}
+
+.frmmaintable{
+	border-right:.0cm solid blue;
+	border-bottom:.0cm solid blue;
+	border-top:.0cm solid blue;
+	border-left:.0cm solid blue;
+	1border-top-left-radius: 2em 0.5em;
+	1border-top-right-radius: 1em 3em;
+	1BACKGROUND:#0480ba;	
+	1padding:2px 2px 2px 2px;
+	box-shadow: 2px 1px 1px 2px #888888;
+}
+.listtable{
+	box-shadow: 2px 1px 1px 2px #888888;
+	1position:relative;
+	1top:100px;
+	
+}
+.logintable{
+	box-shadow: 1px 1px 1px 1px #888888;
+	border-radius:2px;
+
+}
+
+.fmtable1top{
+	 BACKGROUND:#465500; COLOR:black; FONT-FAMILY: Candara,Arial Narrow,Arial,Lucida Bright, lucidabright, Georgia, serif; 
+}
+.fmtable1top{
+	 FONT-WEIGHT:bold; FONT-SIZE: 2.5em; LINE-HEIGHT: 1.5em;position:relative;
+}
+.test{
+	border-radius:5px;
+}
+.fbutton{
+	FONT:Bold 13px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	text-align:left;
+	COLOR:#FFFFFF;
+	1WIDTH:273px;
+	border-right:.02cm solid blue;
+	border-bottom:.02cm solid blue;
+	border-top:.02cm solid blue;
+	border-left:.02cm solid blue;
+	border-radius:5px;
+    padding:5px 8px 5px 8px;
+	BACKGROUND:#0089d1;
+	white-space:normal;
+	
+}
+.button{
+	FONT:13px Arial Rounded MT Bold,Arial;
+	PADDING-BOTTOM: 5px; 
+	PADDING-LEFT: 5px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-TOP: 5px;
+	border-radius:5px;
+	width:100px;
+}
+.frontlog{
+  FONT: 20px Corbel,Arial Rounded MT Bold,Arial Narrow,Arial;
+}
+.frontlic{
+  FONT: 10px Corbel,Arial Rounded MT Bold,Arial Narrow,Arial;
+}
+
+H2{
+  FONT: 20px Arial Rounded MT Bold,Arial Narrow,Arial
+}
+H3{
+  FONT: 14px Arial Rounded MT Bold,Arial Narrow,Arial;position:relative;left:20
+}
+LI{
+  FONT:bold 13px Arial,Arial Narrow,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.moduli{
+  FONT:13px Arial,Arial Narrow,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.ftopcaption{
+  FONT:bold 17px candara, Arial ,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.fcaption{
+  FONT:bold 12px Corbel,Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+  COLOR:#034979;
+}
+.caption{
+  FONT: bold 12px Arial Rounded MT Bold,Arial Narrow,Arial;
+  COLOR:#034979;
+  1text-shadow: 5px 5px 5px #868686;
+}
+.sheader {
+	COLOR:#FFFFFF;
+	FONT:  18px Arial,Arial Rounded MT ,Lucida Bright,Georgia,Arial,Monotype Corsiva;
+	1PADDING-LEFT: 8px; 
+	text-shadow: 5px 5px 5px #000000;
+}
+.sheaderdesc {
+	 COLOR:#ffffff;FONT: 14px Arial,Arial Narrow,goudy old style,Arial,Georgia,Lucida Bright,Monotype Corsiva;PADDING-LEFT: 20px;
+}
+.value {
+	COLOR:black; 
+	FONT-FAMILY: "Candara,Arial Narrow",Arial, Tahoma,Verdana, Helvetica, sans-serif; 
+	FONT-SIZE: 0.8em; 
+	FONT-WEIGHT: bold;
+}
+.field {
+	BACKGROUND:#ecf5fb;
+	COLOR:black;  
+	1FONT-WEIGHT: bold;
+	FONT-FAMILY: Arial, Tahoma, Verdana, Helvetica, sans-serif; 
+	FONT-SIZE: 12px;
+	1border-left:1px solid #c3c3c3;
+	1border-right:1.5px solid #c3c3c3;
+	1border-top:1px solid #7c7c7c;
+	1border-bottom:1.5px solid #c3c3c3;
+	padding:2px 2px 2px 2px;	
+}
+.lc {
+	 COLOR:#ffffff;
+	 FONT-FAMILY: Arial,Tahoma,Verdana, Helvetica, sans-serif; 
+	 FONT-SIZE: 13px ; 
+	 FONT-WEIGHT:BOLD; 
+	 1text-shadow: 5px 5px 5px #000000;
+}
+.lh {
+	COLOR:#034979;
+	FONT:bold 12px Arial, Arial Narrow;
+	1text-shadow: 5px 5px 5px #868686;
+}
+.lhd {
+	COLOR:#ffffff;
+	FONT:bold 12px Arial, Arial Narrow;
+	1text-shadow: 5px 5px 5px #868686;
+}
+.p {
+	COLOR:#034979; 
+	FONT: 12px Arial, Arial Narrow;
+}
+.pold {
+	COLOR:black;
+	FONT:normal  12px Arial,Arial Narrow;
+}
+.logh {
+	COLOR:#FFFFFF;
+	1COLOR:#034979;
+	FONT:bold 12px Arial,  Georgia, Tahoma,Verdana, Helvetica, sans-serif;
+	1text-shadow: 5px 5px 5px #000000;
+}
+.topbarimg1{
+	border-left:.05cm solid #034979;
+	1border-right:.05cm solid #034979;
+	1border-top:.05cm solid #034979;
+	1border-bottom:.05cm solid #034979; 
+}
+.listth{
+
+	PADDING-BOTTOM: 4px; 
+	PADDING-LEFT: 3px; 
+	PADDING-RIGHT: 3px; 
+	PADDING-TOP: 4px;
+	border-left:.05cm solid #ffffff;
+	border-right:.05cm solid #ffffff;
+	border-top:.05cm solid #ffffff;
+	border-bottom:.05cm solid #ffffff; 
+}
+.listtd{
+	PADDING-BOTTOM: 2px; 
+	PADDING-LEFT: 2px; 
+	PADDING-RIGHT: 2px; 
+	PADDING-TOP: 2px;
+	border-left:.05cm solid #ffffff;
+	border-right:.05cm solid #ffffff;
+	border-top:.05cm solid #ffffff;
+	border-bottom:.05cm solid #ffffff; 
+}
+
+.stable {
+	border-left:.05cm solid white;border-right:.05cm solid #8d683e;border-top:.05cm solid white;border-bottom:.05cm solid #8d683e;position:fixed
+}
+.tt{
+background:#8bb50b
+}
+
+.searchtable {
+	BACKGROUND: #ecf5fb;
+	border-left:1px solid white;
+	border-right:1px solid #8d683e;
+	border-top:1px solid white;
+	border-bottom:1px solid #8d683e; 
+	FONT-WEIGHT: bold;
+	PADDING-LEFT: 4px;
+	PADDING-bottom: 4px;
+	PADDING-top: 4px;
+	PADDING-right: 4px;
+	text-decoration:none;
+}
+.err {
+	COLOR:red; FONT-FAMILY: Arial, Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 1.2em; FONT-WEIGHT: bold;
+}
+.modname{
+	 COLOR:#465500; FONT-FAMILY: Candara,Arial Narrow,Arial; FONT-WEIGHT:bold; FONT-SIZE: .8em;TEXT-DECORATION: underline
+}
+.modnameonlymodule{
+  COLOR:#6c4f2f; FONT: 17px Candara,Arial Narrow,Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;TEXT-DECORATION: underline
+}
+.modnameonlymodule{
+  position:relative;top:20;
+}
+.modlist  {
+  COLOR:#6c4f2f; FONT: 14px Candara,Arial Narrow,Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;TEXT-DECORATION: underline
+}
+.m{
+	COLOR: #ffffff;
+	FONT: bold 13px Arial,Candara,Tahoma;
+	TEXT-DECORATION: none;
+}
+
+.buslist{
+	FONT:Bold  13px Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif,Rounded MT Bold,Arial Narrow;
+	COLOR:#FFFFFF;
+	WIDTH:248px;
+	border-right:.02cm solid blue;
+	border-bottom:.02cm solid blue;
+	border-top:.02cm solid blue;
+	border-left:.02cm solid blue;
+	border-radius:5px;
+	BACKGROUND:#0480ba;	
+	padding:5px 5px 5px 5px;
+	TEXT-DECORATION:none;
+}
+
+
+#image_container img {
+width:10%;
+height:10%;
+}
+
+
+
+

@@ -1,0 +1,23 @@
+product ZAB ERP
+
+table actopsheetexp
+  caption "Top Sheet View"
+  columns zauserid,zid,xvoucher,xdate,xacc,xsub,xdesc,xlong,xprime,xstudenttype
+
+  primary key zid,xvoucher
+
+  foreign key
+        zid references zbusiness.zid
+  end foreign key
+
+  sql create view actopsheetexp (zauserid,zid,xvoucher,xdate,xacc,xsub,xdesc,xlong,xprime,xstudenttype) ~
+                  as SELECT        b.zauserid, b.zid, b.xvoucher, CONVERT(date,xdate,110),  a.xacc,a.xsub, c.xdesc, b.xlong, a.xprime, c.xstudenttype ~
+FROM            dbo.acdetail AS a INNER JOIN dbo.acheader AS b ON a.zid = b.zid AND a.xvoucher = b.xvoucher INNER JOIN ~
+                         dbo.acmst AS c ON a.zid = c.zid AND a.xacc = c.xacc ~
+WHERE        (a.zid = 100010) AND (a.xacc NOT IN ('12007', '13001')) AND (LEFT(b.xvoucher, 2) = 'CV') AND (a.xvoucher IN ~
+                             (SELECT DISTINCT xvoucher FROM dbo.acdetail WHERE (zid = 100010) AND (xacc IN ('12007', '13001'))))
+
+
+
+end table
+

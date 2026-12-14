@@ -1,0 +1,153 @@
+screen acdashboard
+
+     sections form one,jscript myscript
+
+
+     form one
+        caption "Accounts Dashboard"
+        return "login"
+        layout 2
+        pstyle graph
+        objects pograph9,pograph12,pograph11//,pograph14,pograph10//,pograph3,pograph4,,pograph5,pograph6,pograph7,pograph8
+
+		field pograph9
+			column 2
+			graphtype 3d-column//column-basic//pyramid//line-labels//funnel//combo-multi-axes//3d-pie-donut//combo-multi-axes//combo-multi-axes//
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph10
+			//column 2
+			graphtype 3d-column//3d-pie-donut//line-labels//funnel//combo-multi-axes//3d-pie-donut//pyramid//3d-column//column-basic//combo-multi-axes//combo-multi-axes//
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph11
+			column 2
+			graphtype 3d-pie-donut//3d-column//line-labels//funnel//combo-multi-axes//3d-pie-donut//pyramid//3d-column//column-basic//combo-multi-axes//combo-multi-axes//
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph12
+			column 2
+			graphtype 3d-pie-donut//3d-column//line-labels//funnel//combo-multi-axes//pyramid
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph14
+			column 2
+			graphtype 3d-pie-donut//3d-column//line-labels//funnel//combo-multi-axes//pyramid
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph6
+			column 2
+			graphtype 3d-pie-donut//column-rotated-labels//pyramid//funnel//combo-multi-axes//3d-pie-donut//
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph7
+			//column 2
+			graphtype funnel//3d-pie-donut//3d-column//line-labels//funnel//combo-multi-axes
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph8
+			//column 2
+			graphtype 3d-pie-donut//3d-pie//combo-multi-axes//column-rotated-labels//funnel//3d-column//line-labels//funnel//
+			graphsp zabsp_dashboard_getxcategory//,pograph1
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph2
+			graphtype 3d-pie//pyramid//column-rotated-labels//funnel//3d-pie//column-drilldown//pyramid//3d-column
+			graphsp zabsp_dashboard_getxcategory
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		
+		field pograph3
+			graphtype column-drilldown//pyramid//3d-column//
+			graphsp zabsp_dashboard_getxcategory
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+		
+		field pograph4
+			graphtype treemap-large-dataset//line-labels//3d-pie
+			graphsp zabsp_dashboard_getxcategory
+			graphtable graphdata
+			attrib local
+			display const
+		end field
+
+        embed onsubmit="submitit(this)"
+
+     end form
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        function clicked(b){
+          detail=b.value
+        }
+        function submitit(form){
+
+  	      if (detail=="Detail"){
+            form.screen.value = "poorddetail"
+            form.searchbutton.value = "Top"
+          }
+	        if (detail=="Ammendment"){
+            form.screen.value = "polcamend"
+            form.searchbutton.value = "Top"
+          }
+	        if (detail=="Costs"){
+            form.screen.value = "poordcost"
+            form.searchbutton.value = "Top"
+          }
+	        if (detail=="Commodity"){
+            form.screen.value = "poordcommodity"
+            form.searchbutton.value = "Top"
+          }
+	        if (detail=="Shipment"){
+            form.screen.value = "poordshipment"
+            form.searchbutton.value = "Top"
+          }
+	        if (detail=="Receiving"){
+            form.screen.value = "poordreceive"
+            form.searchbutton.value = "Top"
+          }
+            return false
+        }
+        </script>
+    end jscript
+
+ end screen

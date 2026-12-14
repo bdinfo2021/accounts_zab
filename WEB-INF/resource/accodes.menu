@@ -1,0 +1,11 @@
+//General Accounts Codes & Parmeter.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+	//Transaction Code                 |#classPath+"/login?screen=xtrn(xtypetrn=GL Voucher)"
+//Expense Sub Code                 |#classPath+"/login?screen=xcodes(xtype=Expenditure)"
+Student Type             |#classPath+"/login?screen=xcodes(xtype=Student Type)"	|ac     |      |purchase.png|210
+Student Campus         |#classPath+"/login?screen=xcodes(xtype=Student Campus)"	|ac     |      |inventory.png|210
+Payment Type             |#classPath+"/login?screen=xcodes(xtype=Payment Type)"	|ac     |      |management.png|210
+//-------------------------------------------------------------------
+

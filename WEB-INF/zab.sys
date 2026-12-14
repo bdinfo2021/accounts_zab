@@ -1,0 +1,54 @@
+//zab.sys
+[general]
+product //ZAB
+softname //Enterprise Resource Planning (ERP) System
+licenseto //Rancon Imports Limited
+company
+modules ca,sh
+params ar,ap //ac,ca,ar,ap,op,im
+//report1URL "http://192.168.139.1/"
+//report1URL "http://localhost/"
+//report1URL "http://localhost:8080/bunty/"
+report1URL "http://localhost/reports/"
+uploadPath #app+"\uploads"
+column table,medical,fa//,mo
+
+self yes
+user yes
+business no
+branch yes
+smtpserver smtp.gmail.com
+smtpport 465
+localnet 172.16.2
+//report2URL "http://192.168.139.2/cgi-bin/wcscgi.exe/reports/"
+//report2URL "http://192.168.139.1/"
+
+
+jdbctype "jdbc"
+//dbservertype "mysql"
+dbservertype "mssql"
+//dbservertype "oracle"
+
+//driver "com.mysql.jdbc.Driver"
+
+//driver "sun.jdbc.odbc.JdbcOdbcDriver"
+driver "com.microsoft.sqlserver.jdbc.SQLServerDriver"
+//dburl "jdbc:odbc:ZABDB"
+
+dburl "jdbc:sqlserver://localhost;databaseName=zabdb"
+//dburl "jdbc:mysql://localhost:3306/zabdb"
+
+dbuser "sa"
+dbpassword "sql@s3rv3r"
+//dbuser "root"  //mysql
+//dbpassword "root" //mysql
+
+smsport COM4
+//boreportURL "http://172.16.2.6:8080/businessobjects/enterprise11/viewrpt.cwr"
+boreportURL "http://172.16.2.6:8080/businessobjects/enterprise11/go.jviewer"
+bouser administrator
+bopass ""
+boauthtype secEnterprise
+
+jasperuser jasuser
+jasperpass "jaspass"

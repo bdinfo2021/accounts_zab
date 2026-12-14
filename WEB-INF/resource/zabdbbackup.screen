@@ -1,0 +1,105 @@
+screen zabdbbackup
+
+     sections form one,jscript myscript
+
+     form one
+        caption "ZABDB Backup"
+        order
+        return "login"
+        layout 2
+        pstyle 3
+        objects Clear,Confirm,"<p>" ,~
+                xref,xdate display(const),xname,xpassword 
+
+
+		field xref
+			caption Type Path: C:\ZABSQLDB
+			width 60
+			default "C:\ZABSQLDB"
+		end field
+
+        field xpassword
+			caption Security Key for SQLDB
+			width 15
+			default ""
+        end field
+
+		field xname
+			caption Name of Business (Short Name)
+			width 50
+			default "BIT"
+        end field
+		
+
+ //       field upload
+  //        event after
+  //      class bmbroker(upload)
+   //       set temp = #spsql(zabsp_fileupload,xtype,xfile)
+   //       end event
+   //     end field
+
+
+        field Confirm
+          event before
+			if xpassword .ne. "SQLDB"
+				error "Cannot Proceed--Please Fill The Security Key"
+			else
+				set temp = #spsql(zabsp_DB_Backup_Auto,#user,xref,xname)		
+			end if
+          end event
+
+			event after			
+				print "<font color=blue size=+3>Successfully Accomplished </font>"
+					if xref .ne. ""
+						print "<font size=+2 color=red>Database - Location: "+xref
+					else if xref .eq. ""
+						print "<font color=red size=+2>Default Location:"D:\ZABSQLDB"</font>"
+					end if	
+				set xpassword = ""					
+			end event
+        end field
+
+		field Update
+				event before
+				set year = #sub(xdate,0,4)
+					print year
+				//if
+			end event
+		end field
+	
+        embed onsubmit="return submitit(this)"
+
+     end form
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        var result
+        function clicked(b){
+          detail=b.value
+        }
+        function submitit(form){
+          result = true
+          if (detail=="Bonus"){
+            form.screen.value = "caitembonus"
+            form.searchbutton.value = "Find xitem=?"
+          }
+          if (detail=="Cost Price"){
+            form.screen.value = "caitemcostprice"
+            form.searchbutton.value = "Find xitem=?"
+          }
+          if (detail=="Sell Price"){
+            form.screen.value = "caitemprice"
+            form.searchbutton.value = "Find xitem=?"
+          }
+
+          detail = ''
+          return result
+        }
+        </script>
+     end jscript
+
+
+end screen

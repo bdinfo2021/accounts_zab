@@ -1,0 +1,211 @@
+screen acsttranscancel
+
+  sidebar list one
+  sections form one,list detail,  jscript myscript
+
+   list one
+    caption "Prepared Voucher"
+    table acheader
+    order xvoucher desc
+	select "xlong = 'Transfer from Collection'"
+    rows 50
+    objects  xvoucher attrib(link "login?screen=acsttranscancel&command=Show&xvoucher=?"), ~
+             xdate,xstatus
+
+   // headers "Line No","Acc Code","Description","Sub Code","Description","Debit","Credit"//,"Amt"
+  end list
+  
+  
+  
+  list detail
+    caption "Detail List"
+    table acdetail
+    order xvoucher,xrow
+    fixed xvoucher
+    rows 50
+    objects  xrow,~ //attrib(link "login?screen=acdetailg&command=Show&xvoucher=?&xrow=?"), ~
+             xacc,desc equals((select xdesc from acmst where acmst.zid=acdetail.zid and acmst.xacc=acdetail.xacc)),~
+			 xsub,subdesc equals((select xorg from acsubview where zid=acdetail.zid and xsub=acdetail.xsub and xacc=acdetail.xacc)),xdebit,xcredit
+
+    totals "","","","","Total",sum,sum
+
+    headers "Line No","Acc Code","Description","Sub Code","Description","Debit","Credit"//,"Amt"
+  end list
+
+
+  form one
+    caption "Voucher Header"
+    table acheader
+    primarykey xvoucher
+    order xvoucher
+    select "xlong = 'Transfer from Collection'"
+    return "login"
+    layout 3
+    pstyle 3
+    objects Show,Clear,Previous,Next,Cancellation,"<p>" ,~
+            xtrn,xvoucher,xdate,xstatusjv,~
+			xfileref display(const),xyear display(const),xper display(const)
+
+
+	field xtrn
+		display constant
+		pick "select xtrn from xtrn where xtypetrn='GL Voucher'"
+	end field
+
+	   field Cancellation
+         event after
+            set temp = #spsql(exec zabsp_SM_GLtrans_Cancel,#id,#user,xvoucher,xdate,"Delete","")
+         end event
+       end field
+
+	   field Modification1
+         event after
+            set temp = #spsql(exec zabsp_SM_GLtrans_Cancel,#id,#user,xvoucher,xdate,"Update",xref)
+         end event
+       end field
+
+    field xwhdesc
+      attrib local
+      caption Division Name
+      display const
+      event after
+        set xwhdesc=xcodes.xlong("xtype='Branch' and xcode='"+xwh+"'")
+      end event
+    end field
+
+    field xorg
+      attrib local
+      caption Customer Name
+      display const
+      event after
+        set xorg=cacus.xorg("xcus='"+xsub+"'")
+      end event
+    end field
+
+    field xlong
+      caption Header Description
+   //  width 80
+   //   height 3
+      column 2
+    end field
+
+        field xdate
+		caption Date
+		display constant
+          event before
+       //    set xyear=#year(xdate,acdef)
+        //   set xper=#per(xdate,acdef)
+          end event
+        end field
+
+    field xstatusjv
+      display constant
+    end field
+
+    field xvoucher
+	//pick xvoucherother
+	set #field(Add.attrib) = "disabled"
+      event after
+		class careports(getjspReport{acvoucher,1,xvoucher,Print Voucher})
+        set globals(xvoucher)=xvoucher
+		set globals(xwh)=xwh
+		
+        if xstatusjv .eq. "Posted" .or. xvoucher .eq. ""
+		  set #field(Delete.attrib) = "disabled"
+		  set #field(Add.attrib) = "disabled"
+		  set #field(Update.attrib) = "disabled"
+//		  set #field(Post.attrib) = "disabled"
+//		  set #field(Unpost.attrib) = "disabled"
+        end if
+		
+        if xstatusjv .ne. "Posted" .or. xvoucher .eq. ""
+//		  set #field(Unpost.attrib) = "disabled"
+        end if
+						
+      end event
+    end field
+		  
+		  
+		field Post
+            event before
+			if xstatusjv .eq. "Post" .or. xstatusjv .eq. ""
+				error "Voucher Already Post or Voucher is not selected"
+			else if xstatusjv .eq. "Suspended"
+				error "Cannot Proceed - Voucher is Suspended"
+			end if
+            end event
+            event after
+			  set temp = #spsql(sp_acPost,#id,#user,xyear,xper,xvoucher,xvoucher)
+	//		  print "<font size=+1 color=red>Voucher No "+voucher+" Posted</font>"
+				print "<font size=+1 color=red>Posted</font>"
+	        action show
+           end if
+		   end event
+          end field
+		  
+		  
+		  field Unpost
+            event before
+			if xstatusjv .ne. "Posted"
+				error "Voucher is not Posted"
+			end if
+            end event
+            event after
+			  set temp = #spsql(sp_acUnPost,#id,#user,xyear,xper,xvoucher,xvoucher)
+			  print "<font size=+1 color=red>Un Posted</font>"
+	        action show
+           end if
+		   end event
+          end field
+		  
+		field Update
+      event before
+		int xday=#sql(int,"select xday from acdef")
+		set preventry=#sql("select xpreventry from acdef")
+		int mon=#per(#date,acdef)
+		int daycon=#sub(#date,8,2)
+		if xstatusjv .eq. ""
+		error "Please Show First"
+		else if mon >xper .and.  daycon >xday .and. preventry .eq. "No"
+		error "Can not Proceed-- Previous month voucher doesnot allow."
+		else if mon>xper+1 .and. preventry .eq. "No"
+		error "Can not Proceed-- Previous month voucher doesnot allow."
+		end if
+      end event
+    end field
+
+
+    embed onsubmit="submitit(this)"
+
+    field Detail
+      embed onclick="clicked(this)"
+    end field
+
+    field Inventory
+      embed onclick="clicked(this)"
+    end field
+
+    field AR
+      embed onclick="clicked(this)"
+    end field
+
+  end form
+
+  jscript myscript
+    <script language="javascript" type="text/javascript">
+    var detail
+    function clicked(b){
+      detail=b.value
+      }
+      function submitit(form){
+        if (detail=="Detail"){
+          form.screen.value = "acdetailg"
+          form.searchbutton.value = "Find xvoucher=?"
+          //return false
+        }
+      }
+
+      </script>
+  end jscript
+
+end screen

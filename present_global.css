@@ -1,0 +1,477 @@
+BODY {
+	BACKGROUND: url(/images/bg.png) #dfd0ba fixed; COLOR: #333; FONT-SIZE: 83.33%; MARGIN: 0px; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+A {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+A:link {
+	TEXT-DECORATION: none
+}
+A:visited {
+	TEXT-DECORATION: none
+}
+A:active {
+	TEXT-DECORATION: underline
+}
+A:hover {
+	TEXT-DECORATION: underline
+}
+H1 A {
+	FONT-WEIGHT: normal
+}
+UL {
+	MARGIN-BOTTOM: 1em; MARGIN-LEFT: 0px; MARGIN-TOP: 1em; PADDING-LEFT: 0px
+}
+OL {
+	MARGIN-BOTTOM: 1em; MARGIN-LEFT: 0px; MARGIN-TOP: 1em; PADDING-LEFT: 0px
+}
+DL {
+	MARGIN-BOTTOM: 1em; MARGIN-LEFT: 0px; MARGIN-TOP: 1em; PADDING-LEFT: 0px
+}
+LI {
+	MARGIN-LEFT: 1.5em; PADDING-LEFT: 0px
+}
+UL LI {
+	LIST-STYLE: square url(/images/bullet.gif)
+}
+H1 {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.5em; FONT-WEIGHT: normal; PADDING-BOTTOM: 0.3em; TEXT-INDENT: -0.55em
+}
+H2 {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1.1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em; TEXT-INDENT: -0.75em
+}
+#about DT {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1.1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em; TEXT-INDENT: -0.75em
+}
+H3 {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 1.8em; TEXT-INDENT: -0.82em
+}
+H4 {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 1.8em; TEXT-INDENT: -0.82em
+}
+TH {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 1.8em; TEXT-INDENT: -0.82em
+}
+CAPTION {
+	FONT-FAMILY: 'lucida sans', Verdana, sans-serif; TEXT-ALIGN: left
+}
+P {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.9em; LINE-HEIGHT: 1.5em
+}
+BLOCKQUOTE {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.9em; LINE-HEIGHT: 1.5em
+}
+LI {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.9em; LINE-HEIGHT: 1.5em
+}
+TD {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.9em; LINE-HEIGHT: 1.5em
+}
+BLOCKQUOTE {
+	FONT-STYLE: italic; MARGIN-BOTTOM: 1em; MARGIN-TOP: 1em; PADDING-BOTTOM: 0px; PADDING-LEFT: 2em; PADDING-RIGHT: 1em; PADDING-TOP: 0px
+}
+P {
+	MARGIN: 0px 0px 1em
+}
+P {
+	MARGIN-TOP: -1em; TEXT-INDENT: 2em
+}
+DD {
+	FONT-STYLE: italic; MARGIN-LEFT: 1em
+}
+PRE {
+	FONT-FAMILY: "Lucida Console", "Andale Mono", "monotype.com", monospace; FONT-SIZE: 0.9em
+}
+TABLE {
+	MARGIN-BOTTOM: 2em
+}
+TH {
+	TEXT-ALIGN: left; TEXT-INDENT: 0em
+}
+TD {
+	PADDING-BOTTOM: 0.25em; PADDING-LEFT: 0.5em; PADDING-RIGHT: 0.5em; PADDING-TOP: 0.25em; VERTICAL-ALIGN: top
+}
+TH {
+	PADDING-BOTTOM: 0.25em; PADDING-LEFT: 0.5em; PADDING-RIGHT: 0.5em; PADDING-TOP: 0.25em; VERTICAL-ALIGN: top
+}
+TH {
+	BORDER-BOTTOM: #fff 2px solid
+}
+TD {
+	BORDER-BOTTOM: #fff 1px solid; PADDING-LEFT: 0.75em
+}
+STRONG {
+	COLOR: #555
+}
+ACRONYM {
+	FONT-VARIANT: small-caps; TEXT-TRANSFORM: lowercase
+}
+ABBR {
+	FONT-VARIANT: small-caps; TEXT-TRANSFORM: lowercase
+}
+.caps {
+	FONT-VARIANT: small-caps; TEXT-TRANSFORM: lowercase
+}
+CODE {
+	FONT-FAMILY: "Lucida Console", "Andale Mono", "monotype.com", monospace; FONT-SIZE: 1em; FONT-STYLE: normal
+}
+KBD {
+	FONT-FAMILY: "Lucida Console", "Andale Mono", "monotype.com", monospace; FONT-SIZE: 1em; FONT-STYLE: normal
+}
+DFN {
+	FONT-STYLE: normal
+}
+Q {
+	FONT-STYLE: italic; quotes: '\201C' '\201D' '\2018' '\2019'
+}
+Q:unknown {
+	content: open-quote
+}
+Q:unknown {
+	content: close-quote
+}
+BODY Q {
+	FONT-STYLE: normal
+}
+#results {
+	BACKGROUND: #efe8dd
+}
+#blog {
+	BACKGROUND: #efe8dd
+}
+#title {
+	BACKGROUND: #efe8dd
+}
+#content {
+	BACKGROUND: #efe8dd
+}
+#title {
+	BORDER-BOTTOM: #cfb997 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#results {
+	BORDER-BOTTOM: #cfb997 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#content {
+	BORDER-BOTTOM: #cfb997 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#blog {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#archive #results {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#title {
+	PADDING-BOTTOM: 1em; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 1em
+}
+UL.entry LI {
+	LIST-STYLE: none none; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px; TEXT-INDENT: 0px
+}
+UL#comments LI {
+	LIST-STYLE: none none; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px; TEXT-INDENT: 0px
+}
+#results LI {
+	LIST-STYLE: none none; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px; TEXT-INDENT: 0px
+}
+#thumbs LI {
+	LIST-STYLE: none none; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px; TEXT-INDENT: 0px
+}
+UL.entry UL LI {
+	LIST-STYLE: square url(/images/bullet.gif)
+}
+UL#comments UL LI {
+	LIST-STYLE: square url(/images/bullet.gif)
+}
+UL.entry OL LI {
+	LIST-STYLE: decimal
+}
+UL#comments OL LI {
+	LIST-STYLE: decimal
+}
+UL.entry UL LI {
+	MARGIN-LEFT: 1.5em
+}
+UL.entry OL LI {
+	MARGIN-LEFT: 1.5em
+}
+UL#comments UL LI {
+	MARGIN-LEFT: 1.5em
+}
+UL#comments OL LI {
+	MARGIN-LEFT: 1.5em
+}
+LI {
+	LIST-STYLE: inside; TEXT-INDENT: -1.5em
+}
+.postdate {
+	COLOR: #666; FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 0.77em; FONT-VARIANT: small-caps; FONT-WEIGHT: normal; LETTER-SPACING: 0.1em; PADDING-LEFT: 1em; TEXT-TRANSFORM: lowercase
+}
+P.permalink {
+	FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 0.8em; MARGIN-BOTTOM: 3em; TEXT-ALIGN: right
+}
+P.permalink {
+	MARGIN-TOP: 0px
+}
+P.permalink A {
+	FONT-WEIGHT: normal
+}
+A.caveat:link {
+	COLOR: #666; FONT-WEIGHT: normal; POSITION: relative; TEXT-DECORATION: none; TOP: -0.3em
+}
+A.caveat:visited {
+	COLOR: #666; FONT-WEIGHT: normal; POSITION: relative; TEXT-DECORATION: none; TOP: -0.3em
+}
+A.caveat:hover {
+	COLOR: #666; FONT-WEIGHT: normal; POSITION: relative; TEXT-DECORATION: none; TOP: -0.3em
+}
+A.caveat:active {
+	COLOR: #666; FONT-WEIGHT: normal; POSITION: relative; TEXT-DECORATION: none; TOP: -0.3em
+}
+.caveat {
+	COLOR: #666; FONT-WEIGHT: normal; POSITION: relative; TEXT-DECORATION: none; TOP: -0.3em
+}
+.nav {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-TOP: 1.8em; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em
+}
+#numcomments {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-TOP: 1.8em; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em
+}
+.nav {
+	MARGIN-TOP: 0px
+}
+#numcomments H2 {
+	MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+.nav P {
+	FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 0.8em; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+.nav A {
+	FONT-WEIGHT: normal
+}
+#features #photo IMG {
+	BORDER-BOTTOM: #fff 2px solid; BORDER-LEFT: #fff 2px solid; BORDER-RIGHT: #fff 2px solid; BORDER-TOP: #fff 2px solid; HEIGHT: 104px; WIDTH: 104px
+}
+#index IMG {
+	BORDER-BOTTOM: #fff 2px solid; BORDER-LEFT: #fff 2px solid; BORDER-RIGHT: #fff 2px solid; BORDER-TOP: #fff 2px solid; HEIGHT: 104px; WIDTH: 104px
+}
+IMG.photo {
+	BORDER-BOTTOM: #fff 2px solid; BORDER-LEFT: #fff 2px solid; BORDER-RIGHT: #fff 2px solid; BORDER-TOP: #fff 2px solid; HEIGHT: 104px; WIDTH: 104px
+}
+#about DD {
+	FONT-STYLE: normal; MARGIN: 0px; PADDING-BOTTOM: 1em
+}
+#listening TH {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid; BORDER-TOP: #efe8dd 1px solid; FONT-WEIGHT: bold
+}
+#index TH {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid; BORDER-TOP: #efe8dd 1px solid; FONT-WEIGHT: bold
+}
+.error {
+	COLOR: #f00
+}
+.char {
+	FONT-FAMILY: Georgia, "Lucida Sans Unicode", "Arial Unicode", "Times New Roman", Arial, Helvetica, serif
+}
+#blog IMG {
+	MARGIN: 0.5em 0.25em 0.25em
+}
+#error FORM {
+	BACKGROUND:#cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#search FORM {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#bookmarks {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#features {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#post FORM {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#act {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#bookmarks LI {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; LIST-STYLE: none none; MARGIN-LEFT: 0px
+}
+#features DIV {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; LIST-STYLE: none none; MARGIN-LEFT: 0px
+}
+#act A {
+	FONT-WEIGHT: normal
+}
+#features A {
+	FONT-WEIGHT: normal
+}
+#bookmarks A {
+	FONT-WEIGHT: normal
+}
+#bookmarks LI {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#features P {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#features DL {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+FORM P {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+FORM H3 {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+FORM LI {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+LEGEND {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+BODY#photo P {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#bookmarks LI LI {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; BORDER-RIGHT: 0px; BORDER-TOP: 0px
+}
+#bookmarks H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+#features H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+#numcomments H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+FORM H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+BODY#photo H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+#bookmarks H2 {
+	FONT-SIZE: 1.37em
+}
+#rss IMG {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; BORDER-RIGHT: 0px; BORDER-TOP: 0px
+}
+#footer {
+	CLEAR: both; COLOR: #808080; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.8em; PADDING-BOTTOM: 0.5em; PADDING-LEFT: 2.7%; PADDING-RIGHT: 2.5%; PADDING-TOP: 4em
+}
+#footer A:link {
+	COLOR: #808080
+}
+#footer A:visited {
+	COLOR: #808080
+}
+#footer IMG {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; BORDER-RIGHT: 0px; BORDER-TOP: 0px; MARGIN: 0.25em
+}
+FORM {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+TEXTAREA {
+	BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 1px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+INPUT {
+	BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 1px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+SELECT {
+	BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 1px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+SELECT {
+	BACKGROUND: #efe8dd
+}
+INPUT.button {
+	BACKGROUND: #cfb997; COLOR: #8c6e41; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+TEXTAREA {
+	BACKGROUND: #efe8dd; DISPLAY: block; WIDTH: 75%
+}
+INPUT.textbox {
+	BACKGROUND: #efe8dd; DISPLAY: block; WIDTH: 75%
+}
+#search INPUT.textbox {
+	DISPLAY: inline
+}
+FIELDSET {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-LEFT: #bfa174 1px solid; BORDER-RIGHT: #bfa174 1px solid; BORDER-TOP: #bfa174 1px solid; MARGIN-BOTTOM: 1em; PADDING-BOTTOM: 0.5em; PADDING-LEFT: 0.5em; PADDING-RIGHT: 0.5em; PADDING-TOP: 0.5em
+}
+LEGEND {
+	COLOR: #555; FONT-WEIGHT: bold
+}
+FORM H3 {
+	FONT-WEIGHT: bold; MARGIN: 0px; TEXT-INDENT: 0px
+}
+P.control LABEL {
+	FLOAT: left; WIDTH: 0.5em
+}
+LI LABEL {
+	FLOAT: left; WIDTH: 13.5em
+}
+P.control {
+	MARGIN: 0.5em 0px
+}
+FIELDSET LI {
+	DISPLAY: inline; LIST-STYLE: none none; MARGIN-LEFT: 0px
+}
+FIELDSET UL {
+	MARGIN: 0px
+}
+LI LI {
+	FONT-SIZE: 1em! important
+}
+LI BLOCKQUOTE {
+	FONT-SIZE: 1em! important
+}
+LI P {
+	FONT-SIZE: 1em! important
+}
+BLOCKQUOTE P {
+	FONT-SIZE: 1em! important
+}
+TD P {
+	FONT-SIZE: 1em! important
+}
+TD H3 {
+	FONT-SIZE: 1em! important
+}
+TD H4 {
+	FONT-SIZE: 1em! important
+}
+TD LI {
+	FONT-SIZE: 1em! important
+}
+LI TD {
+	FONT-SIZE: 1em! important
+}
+LI TH {
+	FONT-SIZE: 1em! important
+}
+P {
+	MARGIN-BOTTOM: 1em! important; MARGIN-TOP: 1em! important; TEXT-INDENT: 0px! important
+}
+LI BLOCKQUOTE {
+	MARGIN-LEFT: 0px! important; MARGIN-RIGHT: 0px! important
+}
+LI P {
+	MARGIN-LEFT: 0px! important; MARGIN-RIGHT: 0px! important
+}
+FIELDSET P {
+	MARGIN-LEFT: 0px! important; MARGIN-RIGHT: 0px! important
+}
+LI H2 {
+	FONT-SIZE: 1.22em
+}
+LI H3 {
+	FONT-SIZE: 1.11em
+}
+LI H4 {
+	FONT-SIZE: 1.11em
+}
+TD H3 {
+	MARGIN-TOP: 0.5em; TEXT-INDENT: 0px
+}
+TD H4 {
+	MARGIN-TOP: 0.5em; TEXT-INDENT: 0px
+}

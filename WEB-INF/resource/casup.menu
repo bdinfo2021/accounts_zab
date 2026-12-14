@@ -1,0 +1,11 @@
+//Suppliers.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Suppliers                        |#classPath+"/login?screen=casup"|common
+Suppliers (Update)                       |#classPath+"/login?screen=casupupdate"|common
+Supplier Groups                  |#classPath+"/login?screen=xcodesgsup"
+Supplier Code                    |#classPath+"/login?screen=xtrn(xtypetrn=Supplier Code)"
+Supplier Category                      |#classPath+"/login?screen=xcodes(xtype=Supplier Category )"
+//-------------------------------------------------------------------
+

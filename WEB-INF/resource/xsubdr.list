@@ -1,0 +1,13 @@
+     list xsubdr
+	 caption "Sub Account"
+        table acsubdrview
+        order xaccdr,xsub
+		linkobjects xaccdr
+        select "((xsub like '%"+zvalue+"%' or xorg like '%"+zvalue+"%'))"// and xacc='"+xacc+"')"
+        rows 20
+        objects xsub attrib(link "abc" embed onclick="return updateParent(this:'')"), ~
+                xorg,xmadd,xaccdr
+
+     end list
+
+

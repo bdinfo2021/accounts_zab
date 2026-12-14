@@ -1,0 +1,6 @@
+//General Ledger Reports.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Cross Year account ledger 		 |#classPath+"/login?screen=*jspcrystal acleddailyall(xdiv=Division,xdate=From Date,xdate=To Date,xacc=Account=,xsub=Subaccount)"
+Cross Year Sub-code Trial balance |#classPath+"/login?screen=*jspcrystal actblsubdateall(xdiv=Division,xdate=From Date=#date,xdate=To Date=#date)"

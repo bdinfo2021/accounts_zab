@@ -1,0 +1,81 @@
+screen acgroup
+
+     sidebar list one
+     sections  form one, jscript myscript
+
+     list one
+        caption "Chart of Accounts"
+        table acgroup
+        order xgroup
+        rows 50
+        objects  xgroup attrib(link "login?screen=acgroup&command=Show&xgroup=?"),~
+				xdesc,xacctype,xhrc1,xhrc2,xhrc3,xnum
+     end list
+   
+     form one
+        caption "Accounts Group Serial"
+        table acgroup
+        primarykey xgroup
+        order xgroup
+        return "login"
+        layout 2
+        pstyle 3
+        objects Show,Clear,Update,Add,*next, Top,Previous,Next, Bottom,"<p>" ,~
+			   xgroup,xdesc display(const),xacctype,xhrc1,xhrc2,xhrc3,xnum,~
+			   xhrc4 display(hide),xhrc5 display(hide)
+
+
+		field xacctype
+			display combo
+			pick "Asset,Liability,Income,Expenditure"
+		end field
+			   
+        field Sub
+          embed onclick="clicked(this)"
+        end field
+
+        field Budget
+          embed onclick="budgeted(this)"
+        end field
+
+        embed onsubmit="submitit(this)"
+
+
+
+	
+     end form
+
+
+
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        function clicked(b){
+          detail=b.value
+        }
+        function budgeted(b){
+          detail="budgeted"
+        }
+        function submitit(form){
+
+	    if (detail=="Sub Code"){
+            form.screen.value = "acsub"
+            form.searchbutton.value = "Top"
+            //return false
+          }
+	    if (detail=="budgeted"){
+            form.screen.value = "glbud"
+            form.searchbutton.value = "Top"
+            //return false
+          }
+        }
+
+        </script>
+     end jscript
+
+
+
+end screen

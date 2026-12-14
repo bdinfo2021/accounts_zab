@@ -1,0 +1,20 @@
+//Accounts Reports.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Chart of Account                      |#classPath+"/login?screen=*jspcrystal accode(xgroup=Account Group,xviewtype=Preview Type)"
+Voucher Box Reference                 |#classPath+"/login?screen=*jspcrystal acfileref(xfileref=Box No.)"
+Transaction Listing   	    |#classPath+"/login?screen=*jspcrystal actrnlisting(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xstatusjvrep=Status)"
+Ledger                           |#classPath+"/login?menu=acledreport"
+//Ledger (Export)                    |#classPath+"/login?menu=acledreportsex"
+Trail Balance (PDF)	                |#classPath+"/login?menu=actrialreport"
+Trail Balance (Export)	                |#classPath+"/login?menu=actrialreportsex"
+	//AP Ledger                           |#classPath+"/login?menu=apledreport"
+	//AR Ledger                          |#classPath+"/login?menu=arreports"
+	//Cross Year Reports	                |#classPath+"/login?menu=acledreportsall"
+	//Travel Expense Reports	                |#classPath+"/login?menu=acledtravel"
+Balance Sheet                    |#classPath+"/login?screen=*jspcrystal acbalancesheetdate(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year)"
+Balance Sheet Detail                   |#classPath+"/login?screen=*jspcrystal acbalancesheetdatedetail(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year)"
+Profit & Loses               |#classPath+"/login?screen=*jspcrystal acplaccountdate(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year)"
+Profit & Loses Detail      |#classPath+"/login?screen=*jspcrystal acplaccountdatedetail(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year)"
+

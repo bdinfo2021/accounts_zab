@@ -1,0 +1,34 @@
+screen acunpostdate
+
+     caption "UnPosting By Date"
+     sections form one,  jscript myscript
+
+
+
+     form one
+        caption "UnPosting By Date"
+        return "login"
+        layout 2
+	  pstyle 3 
+
+        objects UnPost,"<p>" ,~
+                 xfdate,xtdate,xtrncombo
+
+ 
+	field unpost
+         event before
+          //  set temp = #spsql(sp_acUnPostdate,#id,#user,xdate)
+		  print "<font size=+1 color=red>This process under development</font>"
+         end event
+       end field
+
+        embed onsubmit="submitit(this)"
+     end form
+
+     jscript myscript
+
+     end jscript
+
+
+
+end screen

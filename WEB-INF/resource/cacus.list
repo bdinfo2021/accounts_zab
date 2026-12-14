@@ -1,0 +1,14 @@
+list cacus
+  table cacus
+  order xcus desc
+        select "((xcus like '%"+zvalue+"%' or xorg like '%"+zvalue+"%') and xtype in('Customer','Buyer','Supplier'))"
+        rows 10
+		searchselect "xtype in('Customer','Buyer','Supplier')"
+		objects xcus attrib(link "abc" embed onclick="return updateParent(this:'xcus')"), ~
+          xorg,xmadd
+
+  header "Customer ID","Customer Name","Mailing Address"//,"Route","Customer Type","Customer Ref. ID"
+        
+end list
+
+

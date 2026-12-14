@@ -1,0 +1,275 @@
+#topstrip1{
+	BACKGROUND: #8c6e41; BORDER-BOTTOM: #735a34 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+#nav {
+	BACKGROUND: #af8951; BORDER-BOTTOM: #8c6e41 1px solid; BORDER-TOP: #bfa174 1px solid; HEIGHT: 30px; WIDTH: 100%
+}
+#botstrip1{
+	BACKGROUND: #bfa174; BORDER-BOTTOM: #af8951 1px solid; BORDER-TOP: #cfb997 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+#botstrip SPAN{
+	POSITION:relative;LEFT:4
+}
+.listtableoff{
+  POSITION:relative;TOP:80
+}
+BODY {
+	BACKGROUND: #dfd0ba fixed; COLOR: #333; FONT-SIZE: 83.33%; MARGIN: 0px; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+
+#title {
+	MARGIN: 0px 1% 1.0em
+}
+#title {
+	BACKGROUND: #efe8dd
+}
+#title {
+	BORDER-BOTTOM: #cfb997 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#title {
+	PADDING-BOTTOM: 0em; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0em
+}
+#table3 {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#stable INPUT.textbox {//
+	FONT-FAMILY: Garamond,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.1em
+}
+.trntextbox {//
+	BACKGROUND:#EFE8DD; FONT-FAMILY: Garamond,Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.10em
+}
+.combobox {//
+	BACKGROUND:#EFE8DD; FONT-FAMILY: Georgia,Garamond,Verdana, sans-serif; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.10em
+}
+#stable {     //#cfb997
+	BACKGROUND: black; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#stable {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+#stable H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+
+#stable span H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 2.1em; TEXT-INDENT: -0.12em
+}
+
+#sbutton {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+
+#sbutton INPUT.button {
+	BACKGROUND: #cfb997; COLOR: #8c6e41; FONT-FAMILY:Georgia; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+
+
+INPUT {
+	BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 1px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+.textbox {// DISPLAY:block;
+	BACKGROUND: #efe8dd;
+}
+#stable INPUT.textbox { // DISPLAY:block;//WIDTH:100%
+	BACKGROUND: #efe8dd;
+}
+
+INPUT.button {
+	BACKGROUND: #cfb997; COLOR: #8c6e41; FONT-WEIGHT: bold; HEIGHT: 1.75em; PADDING-BOTTOM: 1px; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; PADDING-TOP: 1px
+}
+
+H1 {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.5em; FONT-WEIGHT: normal; PADDING-BOTTOM: 0.3em; TEXT-INDENT: -0.55em
+}
+H2 {
+	 FONT-FAMILY: 'lucida sans', Verdana, sans-serif; FONT-SIZE: 1.1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em; TEXT-INDENT: -0.75em
+}
+
+#table2 {
+	BACKGROUND: #cfb997; BORDER-LEFT: #efe8dd 1px solid; BORDER-RIGHT: #bfa174 1px solid
+}
+#table2 {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-BOTTOM: 0px; MARGIN-TOP: 0px
+}
+#table2{
+POSITION: relative; TOP: 0px;left:45px
+}
+#table3 {
+POSITION: relative; TOP: 0px;left:10px
+}
+#table3 H2 {  //#ffffff
+	COLOR: black; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+#table3 SPAN H2{
+	 FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.5em;
+}
+H31 {
+	COLOR:#cfb997; FONT-FAMILY: 'lucida sans', Garamond,Verdana, sans-serif; FONT-SIZE: 1em; FONT-WEIGHT: normal; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 1.8em; TEXT-INDENT: -0.82em
+}
+#table2 H3 {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#table2 H3 {
+	FONT-WEIGHT: bold; MARGIN: 0px; TEXT-INDENT: 0px
+}
+#table2 H3 {
+	MARGIN-LEFT: 20
+}
+#table2 UL {
+	MARGIN-LEFT:12
+}
+
+#leftdiv H3 {
+	FONT-FAMILY: Verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.58em
+}
+#leftdiv H3 {
+	FONT-WEIGHT: bold; MARGIN: 0px; TEXT-INDENT: 0px
+}
+#leftdiv H3 {
+	MARGIN-LEFT: 20
+}
+#leftdiv UL {
+	MARGIN-LEFT:12
+}
+
+UL {
+	MARGIN-BOTTOM: 1em; MARGIN-LEFT: 0px; MARGIN-TOP: 1em; PADDING-LEFT: 0px
+}
+#table2 LI {
+	FONT-FAMILY: Verdana, sans-serif; FONT-WEIGHT:regular; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.58em
+}
+#leftdiv LI {
+	FONT-FAMILY: Verdana, sans-serif; FONT-WEIGHT:regular; FONT-SIZE: 0.6em; LINE-HEIGHT: 1.58em
+}
+LI {
+	MARGIN-LEFT: 1.5em; PADDING-LEFT: 0px
+}
+UL LI {
+	LIST-STYLE: square url(/images/bullet.gif)
+}
+LI {
+	FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.5em
+}
+LI {
+	LIST-STYLE: inside; TEXT-INDENT: -1.5em
+}
+LI LABEL {
+	FLOAT: left; WIDTH: 13.5em
+}
+
+
+#1block{
+POSITION: relative; left:8px
+}
+#1block {
+	BACKGROUND: #efe8dd
+}
+#1block {
+	BORDER-BOTTOM: 10px; BORDER-LEFT: #ffffff 1px solid; BORDER-RIGHT: #cfb997 1px solid; BORDER-TOP: #ffffff 1px solid
+}
+#footer {
+	CLEAR: both; COLOR: #808080; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 0.8em; PADDING-BOTTOM: 0.5em; PADDING-LEFT: 2.7%; PADDING-RIGHT: 2.5%; PADDING-TOP: 4em
+}
+.retmain {
+  FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-WEIGHT: regular; FONT-SIZE: .9em; LINE-HEIGHT: 1.5em
+}
+b {
+	COLOR: #8c6e41; FONT-WEIGHT: bold;
+}
+ACRONYM {
+FONT-VARIANT: small-caps; TEXT-TRANSFORM: lowercase
+}
+A {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+.menulist {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+.add {
+	COLOR: #8c6e41; FONT-WEIGHT: bold
+}
+A:link {
+	TEXT-DECORATION: none
+}
+A:visited {
+	TEXT-DECORATION: none
+}
+A:active {
+	TEXT-DECORATION: underline
+}
+A:hover {
+	TEXT-DECORATION: underline
+}
+
+SPAN.p2{//#8c6e41
+  COLOR:#BDBDBD; FONT: bold italic 20px "Lucida Bright",Georgia,Monotype Corsiva, sans-serif
+}
+
+#numcomments {
+	BACKGROUND:#cfb997; BORDER-BOTTOM: #bfa174 1px solid; BORDER-TOP: #dfd0ba 1px solid; MARGIN-TOP: 1 em; PADDING-BOTTOM: 0em; PADDING-TOP: 0em; MARGIN-BOTTOM: 0.2em;
+}
+#numcomments H2 {
+	COLOR: #ffffff; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-SIZE: 1.1em; FONT-WEIGHT: bold; TEXT-INDENT: -0.12em
+}
+.caption  {
+	 COLOR:white; FONT-FAMILY: "Lucida Bright", lucidabright, Georgia, serif; FONT-WEIGHT:bold; FONT-SIZE: 0.7em; LINE-HEIGHT: 1.5em;
+}
+.sheader {
+	 COLOR:white; FONT-FAMILY: Garamond,"Monotype Corsiva", sans-serif; FONT-SIZE: 1.8em; FONT-WEIGHT: bold; MARGIN-BOTTOM: 0.45em; MARGIN-TOP: 0.9em;
+}
+
+<STYLE type="text/css">
+body1 {BACKGROUND-COLOR: #ffcc99; FONT: 12px Arial, Verdana, Helvetica, sans-serif}
+P1 {FONT: 12px Arial, Verdana, Helvetica, sans-serif}
+FORM {FONT: 12px Arial, Verdana, Helvetica, sans-serif}
+A1.group {BACKGROUND-COLOR: silver; COLOR: #4444ff; FONT-WEIGHT: bold}
+SPAN.group1 {BACKGROUND-COLOR: #ffddaa; COLOR: red; FONT-WEIGHT: bold}
+H31 {FONT: bold 13px Arial, Verdana, Helvetica, sans-serif; COLOR: white}
+.b {COLOR:white; FONT: bold 11px  Arial, Tahoma,Verdana, Helvetica, sans-serif}
+.b2 {color:white;FONT: bold italic 12px  Georgia, Tahoma,Verdana, Helvetica, sans-serif}
+.b3 {color:white;FONT: bold 18px  Arial, Tahoma,Verdana, Helvetica, sans-serif}
+.field {COLOR:black;FONT: bold 11px Georgia,Arial, Verdana, Helvetica, sans-serif;}
+.in {COLOR:#000066;FONT:bold italic 14px Arial Narrow,Comic Sans MS,Tahoma, Verdana, Helvetica, sans-serif}
+.dl {BACKGROUND-COLOR:#006699;}
+.p {FONT: bold 10px verdana,Georgia,Arial,Comic Sans MS,Tahoma,Arial, Verdana, Helvetica, sans-serif,}
+.p21 {COLOR:#8c6e41;FONT: bold 45px Monotype Corsiva,Georgia, sans-serif}
+.user1 {COLOR:WHITE;FONT: bold 12px Arial(Western),Georgia, sans-serif}
+.pb {COLOR: blue; FONT: bold 12px Tahoma,Arial, Verdana, Helvetica, sans-serif}
+.pr {COLOR: red; FONT: bold 12px Tahoma,Arial, Verdana, Helvetica, sans-serif;}
+.m {COLOR: #ffff66;FONT: bold 10px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.m {COLOR: white;FONT: 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.m1 {COLOR: white; FONT:  11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.mr {COLOR: yellow; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.mb {COLOR: blue; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.md {COLOR: white; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.mdh {COLOR: darkblue; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.mdr {COLOR: white; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.msr {COLOR: white; FONT: bold 11px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.ms {COLOR: #000066; FONT: 12px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.ms {COLOR: white; FONT: 12px Arial Narrow,Comic Sans MS, Tahoma,Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.h {FONT: italic 14px Tahoma, Arial, Verdana, Helvetica, sans-serif}
+.h {FONT: bold 16px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.main {FONT: 15px Tahoma,Arial, Verdana, Helvetica, sans-serif}
+.l {FONT:bold 10px Georgia,Garamond,Arial, Verdana, Helvetica, sans-serif,}
+.lold {COLOR: white; FONT: bold 14px Arial Narrow,Comic Sans MS,Tahoma,Verdana, Helvetica, sans-serif}
+.page {COLOR:black; FONT:bold  12px Arial,Tahoma,Arial, Verdana, Helvetica, sans-serif}
+.big {FONT: bold 15px Arial Narrow,Verdana, Arial, Helvetica, sans-serif}
+.br {COLOR: black;FONT: bold 20px Arial Black,Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.bl {COLOR: blue; FONT: bold 14px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.bb {COLOR: FONT: bold 13px Arial, Tahoma,Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.bgcolor-ori {BACKGROUND-COLOR: #006699}
+.th2 {BACKGROUND-COLOR: silver;height:10}
+.bgcolorp-ori {BACKGROUND-COLOR: #006699}
+.cb {COLOR: #cc6600; FONT: bold 12px Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.s {BACKGROUND-COLOR:#ccccff;COLOR:darkblue;FONT: bold 14px Arial,Tahoma,Times Roman,Dutch,serif; TEXT-DECORATION: none}
+.td {FONT: 12px Tahoma,Times Roman,Dutch,serif; TEXT-DECORATION: none}
+.sl {FONT: 14px Times Roman,Dutch,serif; TEXT-DECORATION: none}
+.sm {FONT: 12px Times Roman,Dutch,serif; TEXT-DECORATION: none}
+.ss {FONT: 11px Times Roman,Dutch,serif; TEXT-DECORATION: none}
+.sb {FONT: bold 12px Times Roman, Dutch,serif; TEXT-DECORATION: none}
+.th {BACKGROUND-COLOR:#929aaf;FONT: bold 18px Arial, Dutch,serif; TEXT-DECORATION: none}
+.th1 {COLOR:white;FONT: bold 14px Tahoma, Dutch,serif; TEXT-DECORATION: none}
+.tdl {BACKGROUN-COLOR:#dddddd;FONT: 14px Arial,Tahoma, Dutch,serif; TEXT-DECORATION: none}
+.mlist {COLOR:white;FONT: bold 11px Tahoma, Dutch,serif; TEXT-DECORATION: none}
+
+</STYLE>

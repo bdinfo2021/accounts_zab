@@ -1,0 +1,16 @@
+product ZAB ERP
+
+table acreqheader
+  caption "AC Requisition Header"
+  columns ztime,zutime,zauserid,zuuserid,zid,xacreqnum,~
+          xdate,xstatusreq,xnote,xdeptname,xwh,xfwh,xtwh,~
+		  xpreparer,xdphead,xdatedph,xcheaker,xdatechk,xmanager,xdatemanager,xgmdf,xdategm,xed,xdateed,xdf,xdatedf,xdmddc,xdatedmddc,~
+		  xtype,xstatus,xvoucher,xstatusap,xregi,xsuperiorsp,xstaff,xbank,xadjustment,xstype,~
+		  xdatereq,xprime,xadvnum
+		  
+
+  primary key zid,xacreqnum
+  foreign key
+        zid references zbusiness.zid
+  end foreign key
+end table

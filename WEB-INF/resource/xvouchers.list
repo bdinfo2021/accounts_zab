@@ -1,0 +1,18 @@
+     list xvouchers
+        table acheader
+        order xvoucher desc
+	//	select "xwh<>'02' and xvoucher like '%"+zvalue+"%'"
+        navigators alpha
+		rows 10
+	//	searchselect "xwh<>'02'"// and left(xcrnnum,2)<>'CR'"	
+        objects xvoucher attrib(link "abc" embed onclick="return updateParent(this:'xvoucher')"), ~
+                xdate,xyear,xstatusjv,zauserid,xfileref,xref
+
+
+        //totals "","Totals","","","","",sum,sum
+
+        //headers none
+     end list
+	 
+
+

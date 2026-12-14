@@ -1,0 +1,153 @@
+.topscreen{
+  BACGROUND:#B3C833; height:10;
+}
+
+BODY {
+	BACKGROUND:#E1FEDC; 
+}
+BODY1 {
+	BACKGROUND:#9CFF8A; 
+}
+.trntextbox {
+	FONT-FAMILY:Candara, Arial Narrow,Arial,Garamond,Verdana, sans-serif;FONT-SIZE: 0.85em; LINE-HEIGHT: 1.1em
+}
+.combobox {
+	FONT-FAMILY:Arial,Garamond,Verdana, sans-serif;FONT-SIZE: 13px;
+}
+.combobox1 {
+	POSITION:relative;LEFT:5
+}
+.textbox1 {
+	POSITION:relative;LEFT:5;FONT-SIZE: 13px; 
+}
+.textbox {
+	border-left:.04cm solid #7EA5B0;border-right:.03cm solid white;border-top:.04cm solid #7EA5B0;border-bottom:.04cm solid white ; 
+}
+.field1 {
+	POSITION:relative;LEFT:5
+}
+.field {
+	COLOR:black; FONT-FAMILY: Arial,Arial Narrow, Tahoma, Verdana, Helvetica, sans-serif; FONT-SIZE: 13px
+}
+.fieldtd {
+	border-left:.05cm solid  #FAEBEB;border-right:.05cm solid #EEE2E2;border-top:.05cm solid  #FAEBEB;border-bottom:.04cm solid #EEE2E2; 
+}	
+.fieldtd1{
+	BACKGROUND-COLOR:#c5f3be
+}
+.prd{
+	 COLOR:black; FONT-FAMILY: Arial,comic sans ms bold,Lucida Bright, lucidabright, Georgia, serif; 
+}
+.prd{
+	 FONT-SIZE: 2.5em; position:relative;left:10
+}
+.soft{
+  COLOR:black; FONT: 17px Arial,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;position:relative;left:12;
+}
+.frmtable {
+	border-left:.05cm solid white;border-right:.06cm solid #BFC4CE;border-top:.05cm solid white;border-bottom:.06cm solid #BFC4CE; 
+}	
+hr{
+  COLOR: #232b00
+}
+.fbutton{
+	BACKGROUND: #B3C833; COLOR:white;FONT: 13px; PADDING-BOTTOM: 1px; PADDING-LEFT: 2px; PADDING-RIGHT: 2px; PADDING-TOP: 1px
+}
+.fbutton{
+	border-left:.08cm solid #C6C833;border-right:.08cm solid #99C833 ;border-top:.08cm solid #C6C833;border-bottom:.08cm solid #99C833; 
+}
+.buttonold{
+	background-color: #B3C833; COLOR:transparent;FONT: 0px;width:50px;height:50px
+}
+.button{
+	background-color: #B3C833; COLOR:transparent;FONT: 0px;width:50px;height:50px
+}
+.button{
+	border-left:.08cm solid #C6C833;border-right:.08cm solid #99C833 ;border-top:.08cm solid #C6C833;border-bottom:.08cm solid #99C833; 
+}
+.fcaption  {
+  FONT: 13px Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.caption  {
+  COLOR:#35383d; FONT:bold 13px Arial,goudy old style,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.captiontd1{
+	border-left:.08cm solid #C6C833;border-right:.08cm solid #99C833 ;border-top:.08cm solid #C6C833;border-bottom:.08cm solid #99C833; 
+}
+.captiontd{
+	BACKGROUND-COLOR:#c5f3be
+}
+.captiontd{
+	border-left:.05cm solid  #FAEBEB;border-right:.05cm solid #EEE2E2;border-top:.05cm solid  #FAEBEB;border-bottom:.04cm solid #EEE2E2; 
+}
+
+.sheader1 {
+	  COLOR:#8B8D8F;FONT:BOLD 40px goudy old style,Arial,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.sheader {
+	  COLOR:#686c6f;FONT: 35px Arial,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.sheadertd1{
+	BACKGROUND-COLOR:#c5f3be
+}
+.value {
+	COLOR:black; FONT-FAMILY: "Candara,Arial Narrow",Arial, Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 0.8em; FONT-WEIGHT: bold;
+}
+.lc {
+	 COLOR:#686c6f;FONT-FAMILY: Arial,Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 15px ; FONT-WEIGHT:BOLD; TEXT-DECORATION: none
+}
+.listthold{
+	border-left:.08cm solid #C6C833;border-right:.08cm solid #99C833 ;border-top:.08cm solid #C6C833;border-bottom:.08cm solid #99C833; 
+}
+.listth{
+	border-left:.08cm solid #C6C833;border-right:.08cm solid #99C833 ;border-top:.08cm solid #C6C833;border-bottom:.08cm solid #99C833; 
+}
+.lh {
+	COLOR:#35383d; FONT:bold 13px Arial,Arial Narrow,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.p {
+	COLOR:#8B8D8F;FONT:normal 13px Arial,Arial Narrow,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;
+}
+.logh {
+	COLOR:#686c6f; FONT: bold 13px Arial,Arial Narrow,  Georgia, Tahoma,Verdana, Helvetica, sans-serif;
+}
+
+INPUT {
+	FONT-FAMILY: "Candara,Arial Narrow",Arial,verdana, sans-serif; 
+}
+.stable1 {
+	border-left:.1cm solid #8d683e;border-top:.1cm solid #8d683e; 
+}
+.stable {
+	border-left:.05cm solid white;border-right:.05cm solid white;border-top:.05cm solid white;border-bottom:.05cm solid white;position:fixed
+}
+.stableold {
+	border-left:.01cm solid #232b00 BORDER-BOTTOM-WIDTH: 1px; BORDER-LEFT-WIDTH: 10px; BORDER-RIGHT-WIDTH: 1px; BORDER-TOP-WIDTH: 1px; FONT-FAMILY: "Candara,Arial",verdana, sans-serif; FONT-SIZE: 1em; LINE-HEIGHT: 1.1em; VERTICAL-ALIGN: bottom
+}
+.tt{
+background:#8bb50b}
+.searchtable {
+	BACKGROUND: #ededeb;border-left:.1cm solid white;border-right:.1cm solid #8d683e;border-top:.1cm solid white;border-bottom:.1cm solid #8d683e; FONT-WEIGHT: bold;
+}
+.err {
+	COLOR:red; FONT-FAMILY: "Candara,Arial Narrow",Arial, Tahoma,Verdana, Helvetica, sans-serif; FONT-SIZE: 1.2em; FONT-WEIGHT: bold;
+}
+.modname{
+	 COLOR:#465500; FONT-FAMILY: Candara,Arial Narrow,Arial; FONT-WEIGHT:bold; FONT-SIZE: .8em;TEXT-DECORATION: underline
+}
+.modnameonlymodule{
+  COLOR:#6c4f2f; FONT: 17px Candara,Arial Narrow,Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;TEXT-DECORATION: underline
+}
+.modnameonlymodule{
+  position:relative;top:20;
+}
+.modlist  {
+  COLOR:#6c4f2f; FONT: 14px Candara,Arial Narrow,Arial,comic sans ms,sans-serif,Georgia,Lucida Bright,Monotype Corsiva;TEXT-DECORATION: underline
+}
+.m {COLOR: #ffff66;FONT: bold 10px Candara,Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+.m {COLOR: white;FONT: 11px Candara,Tahoma,Arial, Verdana, Helvetica, sans-serif; TEXT-DECORATION: none}
+
+
+
+
+

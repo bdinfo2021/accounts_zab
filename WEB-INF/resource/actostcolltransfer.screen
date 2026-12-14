@@ -1,0 +1,89 @@
+screen actostcolltransfer
+
+//     caption "Student Collection To Accounts Transfer"
+	 
+	 sidebar list detail	
+     sections  form one, jscript myscript
+
+  list detail
+	caption "Transfer Student Collection to GL"
+	table student_zabgli
+	//select "xyear="+xyear+" and xper="+xper	
+    rows 50
+    objects xyear,xper,xstudent_type,xstudent_campus,xpayment_type,xpayment_mode,xamount,xfine,xvat
+
+	~//xrow attrib(link "login?screen=acdetailgeneral&command=Show&xvoucher=?&xrow=?"), ~
+            
+   // totals "","","","","Total",sum,sum
+
+    headers "Year","Period","Student Type","Campus","Payment Type","Payment Mode","Amount","Fine","VAT"
+  end list
+
+     form one
+		caption "Transfer Collection to GL "
+		table student_zabgli
+		//order by xyear,per
+        return "login"
+        layout 1
+        pstyle 3
+        objects Show,Clear,Top,Post,"<p>" ,~
+               xyear,xper,xdate
+
+		field year
+			event after
+				set globals(year)=year
+				set globals(per)=per
+			end event
+		end field
+	
+		field xyear
+			default "2016"
+		end field
+
+		field xper
+			caption Month
+			default "11"
+		end field
+		
+	   field post
+         event after
+            set temp = #spsql(exec zabsp_SM_transferSMtoGL,#id,#user,xyear,xper,xdate)
+         end event
+       end field
+
+        field xdate
+          attrib local
+          caption GL Date
+          display text
+        end field
+
+        //embed onsubmit="return submitit(this)"
+        embed onsubmit="submitit(this)"
+     end form
+
+
+
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        function clicked(b){
+          b.value = "Top"
+          detail="clicked"
+        }
+        function submitit(form){
+
+	    if (detail=="clicked"){
+            form.screen.value = "caexch"
+            //return false
+          }
+        }
+
+        </script>
+     end jscript
+
+
+
+end screen

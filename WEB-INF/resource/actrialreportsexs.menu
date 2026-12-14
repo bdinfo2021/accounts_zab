@@ -1,0 +1,14 @@
+//General Ledger Reports.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Date Wise Trial Balance          |#classPath+"/login?screen=*jspcrystal actbldateexs(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+	//Subcode Trial Balance            |#classPath+"/login?screen=*jspcrystal actblsubdateex(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+Subcode Trial Balance            |#classPath+"/login?screen=*jspcrystal actblsubdatewhexs(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+Trial Balance By Group           |#classPath+"/login?screen=*jspcrystal actbldategroupexs(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+	//Trial Balance By Group (Detail) |#classPath+"/login?screen=*jspcrystal actbldategroupdetail(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+	//Consolidated Trial Balance       |#classPath+"/login?screen=*jspcrystal actblcons(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+	//Consolidated Group Trial Balance      |#classPath+"/login?screen=*jspcrystal actbldategroupcons(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+	//Consolidated Group Trial Balance (Detail)      |#classPath+"/login?screen=*jspcrystal actbldategroupdetailcons(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Year=)"
+
+

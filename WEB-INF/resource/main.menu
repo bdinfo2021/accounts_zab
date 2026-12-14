@@ -1,0 +1,36 @@
+//Main.menu
+//---------------------------------------------------------------------------------------
+option                  |action                                          		|modules|models|image|width
+//---------------------------------------------------------------------------------------
+Administration          |#classPath+"/login?menu=com"                    		|ca     |      |administration.png|210
+//General Accounts        |#classPath+"/login?menu=ac"               				|ac     |      |gl.png|210
+Voucher Entry                   |#classPath+"/login?screen=acheadergeneral"			|ac     |      |purchase.png|210
+Voucher Post 					 |#classPath+"/login?screen=acheaderpost"   |ac     |      |posting.png|210
+General Ledger        |#classPath+"/login?menu=acled"               				|ac     |      |purchase.png|210
+//Collection Transfer (By Month)     |#classPath+"/login?screen=actostcolltransfer"	|ac     |      |hrm.png|210
+Collection Transfer     |#classPath+"/login?screen=actostcolltransferbydate"	|ac     |      |hrm.png|210
+Collection Cancel / Delete                   |#classPath+"/login?screen=acsttranscancel"			|ac     |      |purchase.png|210
+//GL Codes & Parameter             |#classPath+"/login?menu=accodes"				|ac     |      |master_setup.png|210
+Master Setup                         |#classPath+"/login?menu=acmst"  		|ac     |      |gl.png|210
+//Reports                          |#classPath+"/login?menu=acreports"   		|ac     |      |hrm.png|210
+//Student Interfaces        |#classPath+"/login?screen=actostcollis"            	|ac     |      |management.png|210
+//Collection Transfers    |#classPath+"/login?screen=actostcolltransferbydates"	|ac     |      |inventory.png|200
+//Voucher Entry                    |#classPath+"/login?screen=acheaders"			|ac     |      |hrm.png|200
+//-------------------------------------------------------------------
+//Reports --                  |#classPath+"/login?screen=acheaders"			|ac     |      |hrm.png|210
+Chart of Accounts                      |#classPath+"/login?screen=*jspcrystal accode(xgroup=Account Group,xstudenttypes=Type,xuser=User=#user,xviewtype=Preview Type)"     |ca     |      |inventory.png|210
+Exp. Account (Top Sheet 1)   |#classPath+"/login?screen=*jspcrystal actopsheetexp(xdate=Date,xuser=Prepared=#user,xviewtype=Preview Type)"    |ca     |      |inventory.png|210
+Exp. Account (Top Sheet 2)   |#classPath+"/login?screen=*jspcrystal actopsheet(xdate=Date,xuser=Prepared=#user,xviewtype=Preview Type)"    |ca     |      |inventory.png|210
+	//Voucher Box Reference                 |#classPath+"/login?screen=*jspcrystal acfileref(xfileref=Box No.)"
+Transaction Listing   	|#classPath+"/login?screen=*jspcrystal actrnlisting(xdate=From Date=#date,xdate=To Date=#date,xdivision=.,xstatusjvrep=Status,xtrncombo = Pre. Code,xuser=User=#user,xviewtype=Preview Type)"  |ca   |    |inventory.png|210
+Cash/Bank Book Ledger   |#classPath+"/login?screen=*jspcrystal acledcashdailys(xdivision=.,xdate=From Date,xdate=To Date,xacc=Account=, xsub=Subaccount,xyearcombo=Financial Year,xviewtype=Preview Type)"    |ca     |      |inventory.png|210
+Accounts Ledger  |#classPath+"/login?screen=*jspcrystal acleddailys(xdivision=.,xdate=From Date,xdate=To Date,xacc=Account=, xsub=Subaccount,xyearcombo=Financial Year,xviewtype=Preview Type)"    |ca     |      |inventory.png|210
+
+//Date Wise Trial Balance          |#classPath+"/login?screen=*jspcrystal actbldates(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year=)" |ca   |    |inventory.png|210
+
+Trial Balance            |#classPath+"/login?screen=*jspcrystal actblsubdatewhs(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year,xviewtype=Preview Type)" |ca   |    |inventory.png|210
+
+Balance Sheet                    |#classPath+"/login?screen=*jspcrystal acbalancesheetdates(xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year,xviewtype=Preview Type)" |ca   |    |inventory.png|210
+Balance Sheet Detail                   |#classPath+"/login?screen=*jspcrystal acbalancesheetdatedetails(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year)" |ca   |    |inventory.png|210
+Profit & Loses               |#classPath+"/login?screen=*jspcrystal acplaccountdates(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year)" |ca   |    |inventory.png|210
+Profit & Loses Detail      |#classPath+"/login?screen=*jspcrystal acplaccountdatedetails(xdivision=.,xdate=From Date=#date,xdate=To Date=#date,xyearcombo=Financial Year)" |ca   |    |inventory.png|210

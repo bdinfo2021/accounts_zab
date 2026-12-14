@@ -1,0 +1,315 @@
+screen acheaderappdf
+
+  sidebar list one,list detail,list reqapp
+  sections form one,  jscript myscript
+
+   list one
+    caption "Detail List"
+    table acheader
+    order xvoucher
+	// select "xstatusjv='Balanced' and xstatus='Recommended'"
+	 select "xstatusjv='Balanced' and xstatus <> 'Rejected' "
+    rows 5
+    objects  xvoucher attrib(link "login?screen=acheaderappdf&command=Show&xvoucher=?"), ~
+             xdate,xstatus
+
+   // headers "Line No","Acc Code","Description","Sub Code","Description","Debit","Credit"//,"Amt"
+  end list
+  
+    list reqapp
+        caption "Last 5 Approved Voucher"
+        table acappview
+       // order xporeqnum desc
+	    order xdate desc
+		select "xposition='"+#user+"'"
+		rows 5
+       objects xvoucher attrib(link "abc" embed onclick="return pickItem(this)"),~
+	   xdate attrib(name xdate#),xdesc attrib(name xdesc#)
+       headers "Requisition No","Date","Division"
+     end list
+  
+  
+  
+  list detail
+    caption "Detail List"
+    table acdetail
+    order xvoucher,xrow
+    fixed xvoucher
+    rows 50
+    objects  xrow,~// attrib(link "login?screen=acdetailgeneral&command=Show&xvoucher=?&xrow=?"), ~
+             xacc,desc equals((select xdesc from acmst where acmst.zid=acdetail.zid and acmst.xacc=acdetail.xacc)),~
+			 xsub,subdesc equals((select xorg from acsubview where zid=acdetail.zid and xsub=acdetail.xsub and xacc=acdetail.xacc)),xdebit,xcredit
+
+    totals "","","","","Total",sum,sum
+
+    headers "Line No","Acc Code","Description","Sub Code","Description","Debit","Credit"//,"Amt"
+  end list
+
+
+  form one
+    caption "Voucher Header"
+    table acheader
+    primarykey xvoucher
+    order xvoucher
+  // select "xstatusjv='Balanced' and xstatus='Recommended' and xper>0"
+//    select "xstatusjv='Balanced' and xper>0  and (xstatus='Reject' or xstatus='Approved')"
+	select "(xstatusjv='Balanced' or xstatus='Approved') and xwh<>02"
+    return "login"
+    layout 2
+    pstyle 3
+		objects Show,Update,Top,Next,Previous,Bottom,*next,Approved,Reject,Reject_Undo,Confirmed,Clear,"<p>" ,~
+            xtrn,xvoucher,xdate,xref,xwh display(h),xsub display(h),xyear display(const),xper display(const),~
+            xstatusjv,xfileref,xoldvoucher display(hide),xlong,xnote,xtype display(hide),xlcno display(h),xpreparer display(hide),xstatus display(const)
+
+	field xtrn
+		display combo
+		pick "select xtrn from xtrn where xtypetrn='GL Voucher'"
+	end field
+
+    field xwh1
+      display const
+	  caption Division Code
+      default "01"
+    end field
+
+    field xwhdesc
+      attrib local
+      caption Division Name
+      display const
+      event after
+        set xwhdesc=xcodes.xlong("xtype='Branch' and xcode='"+xwh+"'")
+      end event
+    end field
+
+    field xorg
+      attrib local
+      caption Customer Name
+      display const
+      event after
+        set xorg=cacus.xorg("xcus='"+xsub+"'")
+      end event
+    end field
+
+    field xlong
+      caption Header Description
+      width 80
+      height 2
+      column 2
+    end field
+	
+	field xnote
+      caption Reject Note
+      width 80
+      height 2
+      column 2
+    end field
+
+        field xdate
+          event before
+           set xyear=#year(xdate,acdef)
+           set xper=#per(xdate,acdef)
+          end event
+        end field
+
+    field xstatusjv
+      display constant
+    end field
+	
+	 field xstatus
+      caption Approval Status
+    end field
+
+    field xvoucher
+//	pick xvoucherother
+	event before
+		set check=acheader.xcheaker("xvoucher='"+xvoucher+"'")
+	end event
+      event after
+		class careports(getjspReport{acvoucher,1,xvoucher,Print Voucher})
+        set globals(xvoucher)=xvoucher
+		set globals(xwh)=xwh
+		
+        if xstatusjv .eq. "Posted"
+          set #field(Delete.display) = "hidden"
+          set #field(Update.display) = "hidden"
+        end if
+		
+        if xstatusjv .eq. "Posted" .or. xvoucher .eq. ""
+		  set #field(Delete.attrib) = "disabled"
+		  set #field(Add.attrib) = "disabled"
+		  set #field(Update.attrib) = "disabled"
+		  set #field(Approved.attrib) = "disabled"
+		  set #field(Reject.attrib) = "disabled"
+        end if
+		
+        if xstatus .eq. "Rejected"
+		  set #field(Approved.attrib) = "disabled"
+        end if
+
+        if check .eq. "Confirmed"
+				set #field(Approved.display) = "hidden"
+				set #field(Reject.display) = "hidden"
+				set #field(Reject_Undo.display) = "hidden"
+				set #field(Delete.display) = "hidden"
+				set #field(Update.display) = "hidden"
+				set #field(Confirmed.attrib) = "disabled"
+        end if
+
+		
+      end event
+    end field
+
+    field Approved
+            event before
+            end event
+            event after
+			set temp = #spsql(zabsp_DATETIME_Update,#id,#user,xvoucher,"acheader","xdatedf","xdf","xstatus","xvoucher","Approved")
+			if #sub(xvoucher,0,2) .eq. "JV"
+			set temp = #spsql(sp_acPost,#id,#user,xyear,xper,xvoucher,xvoucher)
+			end if
+	        action show
+           end if
+		   end event
+          end field
+		  
+		field Reject
+            event before
+//			set status=acheader.xstatus("xvoucher='"+xvoucher+"'")
+//			if status .eq. "Open" .or. status .eq. "Approved"
+			set status=acheader.xstatusjv("xvoucher='"+xvoucher+"'")
+			if status .eq. "Posted"
+				error "Cannot procceed - Already Posted"
+				//error "Voucher can not be reject"
+			else
+				set preparer=pdmst.xposition(xstaff='"+xpreparer+"')
+			print preparer
+				set temp =#sql("update acheader set xstatus='Rejected' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xgm='' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xdategm=null where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xcheaker='' where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xdatechk=null where xvoucher='"+xvoucher+"'")
+				//set temp = #spsql(zabsp_sendmail,#id,#user,xvoucher,"Preparer",xpreparer)
+	        action show
+           end if
+		   end event
+          end field
+		  
+		field Reject_Undo
+            event before
+//			set status=acheader.xstatus("xvoucher='"+xvoucher+"'")
+//			if status .eq. "Open" .or. status .eq. "Approved"
+			set status=acheader.xstatusjv("xvoucher='"+xvoucher+"'")
+			if status .eq. "Posted"
+				error "Cannot procceed - Already Posted"
+				//error "Voucher can not be reject"
+			else
+				set preparer=pdmst.xposition(xstaff='"+xpreparer+"')
+			print preparer
+				set temp =#sql("update acheader set xstatus='Open' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xgm='' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xdategm=null where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xcheaker='' where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xdatechk=null where xvoucher='"+xvoucher+"'")
+				//set temp = #spsql(zabsp_sendmail,#id,#user,xvoucher,"Preparer",xpreparer)
+	        action show
+           end if
+		   end event
+          end field
+
+		  
+		field Confirmed
+            event before
+//			set status=acheader.xstatus("xvoucher='"+xvoucher+"'")
+//			if status .eq. "Open" .or. status .eq. "Approved"
+			set status=acheader.xstatusjv("xvoucher='"+xvoucher+"'")
+			if status .eq. "Posted"
+				error "Cannot procceed - Already Posted"
+				//error "Voucher can not be reject"
+			else
+				set preparer=pdmst.xposition(xstaff='"+xpreparer+"')
+			print preparer
+//				set temp =#sql("update acheader set xstatus='Open' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xgm='' where xvoucher='"+xvoucher+"'")
+				set temp=#sql("Update acheader set xdategm=null where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xcheaker='Confirmed' where xvoucher='"+xvoucher+"'")
+				set temp =#sql("update acheader set xdatechk=null where xvoucher='"+xvoucher+"'")
+				//set temp = #spsql(zabsp_sendmail,#id,#user,xvoucher,"Preparer",xpreparer)
+	        action show
+           end if
+		   end event
+          end field
+		  
+    field Add
+      event before
+	    set xwh="01"
+		set xtype = ""
+		set xlcno = ""
+		set xsub = ""
+		set xoldvoucher = ""
+        set xstatusjv="Balanced"
+		set xpreparer=pdmst.xname("xposition='"+#user+"'")
+		set xstatus="Open"
+  		set xvoucher = #trn("GL Voucher",xtrn,12)
+        class gltrn(acValidateBeforeHeader{xyear,xper})
+      end event
+    end field
+	
+	field Update
+      event before
+		int xday=#sql(int,"select xday from acdef")
+		set preventry=#sql("select xpreventry from acdef")
+		int mon=#per(#date,acdef)
+		int daycon=#sub(#date,8,2)
+		if xstatusjv .eq. ""
+		error "Please Show First"
+		else if mon >xper .and.  daycon >xday .and. preventry .eq. "No"
+		error "Can not Proceed-- Previous month voucher doesnot allow."
+		else if mon>xper+1 .and. preventry .eq. "No"
+		error "Can not Proceed-- Previous month voucher doesnot allow."
+		end if
+      end event
+    end field
+
+    embed onsubmit="submitit(this)"
+
+    field Detail
+      embed onclick="clicked(this)"
+    end field
+
+    field Inventory
+      embed onclick="clicked(this)"
+    end field
+
+    field AR
+      embed onclick="clicked(this)"
+    end field
+
+  end form
+
+  jscript myscript
+    <script language="javascript" type="text/javascript">
+    var detail
+    function clicked(b){
+      detail=b.value
+      }
+      function submitit(form){
+        if (detail=="Detail"){
+          form.screen.value = "acdetailgeneral"
+          form.searchbutton.value = "Find xvoucher=?"
+          //return false
+        }
+      }
+	  
+	    function pickItem(link){
+          if (navigator.appName.indexOf("Netscape") >= 0){
+            document.one.xvoucher.value=link.text
+          }else{
+            document.one.xvoucher.value=link.innerText
+          }
+          return false
+        }
+
+      </script>
+  end jscript
+
+end screen

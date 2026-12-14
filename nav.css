@@ -1,0 +1,39 @@
+#topstrip {
+	BACKGROUND: #8c6e41; BORDER-BOTTOM: #735a34 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+#botstrip {
+	BACKGROUND: #bfa174; BORDER-BOTTOM: #af8951 1px solid; BORDER-TOP: #cfb997 1px solid; FONT-SIZE: 1px; HEIGHT: 15px; WIDTH: 100%
+}
+.skip {
+	DISPLAY: none
+}
+#nav {
+	BACKGROUND: #af8951; BORDER-BOTTOM: #8c6e41 1px solid; BORDER-TOP: #bfa174 1px solid; HEIGHT: 45px; WIDTH: 100%
+}
+#nav IMG {
+	LEFT: 2.5%; POSITION: absolute; TOP: 36px
+}
+#nav H2 {
+	BORDER-BOTTOM: #bfa174 1px solid; BORDER-LEFT: #8c6e41 1px solid; BORDER-RIGHT: #bfa174 1px solid; BORDER-TOP: #8c6e41 1px solid; MARGIN: 0px; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px; POSITION: absolute; RIGHT: 2.5%; TEXT-ALIGN: center; TEXT-INDENT: 0px; TOP: 32px; WIDTH: 7.2em
+}
+#nav H2 A {
+	BACKGROUND: #af8951; BORDER-BOTTOM: #8c6e41 1px solid; BORDER-LEFT: #bfa174 1px solid; BORDER-RIGHT: #8c6e41 1px solid; BORDER-TOP: #bfa174 1px solid; COLOR: #e6e6e6; DISPLAY: block; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 11px; FONT-WEIGHT: normal; MARGIN: 0px; PADDING-BOTTOM: 3px; PADDING-LEFT: 3px; PADDING-RIGHT: 3px; PADDING-TOP: 3px; TEXT-DECORATION: none
+}
+#nav H2 A:active {
+	BACKGROUND: #8c6e41; BORDER-BOTTOM: #735a34 1px solid; BORDER-RIGHT: #735a34 1px solid; COLOR: #e6e6e6
+}
+#nav H2 A:hover {
+	BACKGROUND: #8c6e41; BORDER-BOTTOM: #735a34 1px solid; BORDER-RIGHT: #735a34 1px solid; COLOR: #e6e6e6
+}
+#toc {
+	BACKGROUND: #af8951; COLOR: #e6e6e6; MARGIN: 0px; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px; POSITION: absolute; RIGHT: 2.5%; TOP: 56px; WIDTH: 8em; Z-INDEX: 100
+}
+#toc LI {
+	BORDER-BOTTOM: #735a34 1px solid; BORDER-LEFT: #bfa174 1px solid; BORDER-RIGHT: #8c6e41 1px solid; BORDER-TOP: #bfa174 1px solid; FONT-FAMILY: verdana, sans-serif; FONT-SIZE: 0.8em; LINE-HEIGHT: 1.1em; LIST-STYLE: none none; MARGIN: 0px; TEXT-INDENT: 0px
+}
+#toc A {
+	BACKGROUND: #af8951; COLOR: #e6e6e6; DISPLAY: block; FONT-WEIGHT: normal; PADDING-BOTTOM: 0.5em; PADDING-LEFT: 1.5em; PADDING-RIGHT: 1.5em; PADDING-TOP: 0.5em; TEXT-DECORATION: none
+}
+#toc A:hover {
+	BACKGROUND: #8c6e41; COLOR: #e6e6e6
+}

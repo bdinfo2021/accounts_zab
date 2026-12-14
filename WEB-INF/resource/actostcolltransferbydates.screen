@@ -1,0 +1,82 @@
+screen actostcolltransferbydates
+
+	 
+	sidebar list detail	
+    sections  form one, jscript myscript
+
+	list detail
+		caption "Pending Transfer List"
+		table studenttogldateview
+		//select "xstudent_type='IR'"
+		//order by xdate
+		rows 50
+		objects xdate,xstudent_type,xstudent_campus,xpayment_type,xpayment_mode,xamount,xfine,xvat
+
+		headers "Transaction Date","Student Type","Campus","Payment Type","Payment Mode","Amount","Fine","VAT"
+	end list
+
+    form one
+		caption "Transfer Collection to GL (By Date)"
+//		table studenttogldateview
+		//order by xdate
+        return "login"
+        layout 2
+        pstyle 3
+        objects Show,Clear,Top,Post,"<p>",~
+                xfdate,xtdate,xdatecom
+
+	
+	   field post
+         event after
+            set temp = #spsql(exec zabsp_SM_transferSMtoGLbydate,#id,#user,xfdate,xtdate,xdatecom)
+         end event
+       end field
+
+        field xdatecom
+          attrib local
+          caption GL Date
+          display text
+        end field
+
+        field xfdate
+          attrib local
+          caption From Trnsaction Date
+          display text
+        end field
+
+        field xtdate
+          attrib local
+          caption To Transaction Date
+          display text
+        end field
+
+        //embed onsubmit="return submitit(this)"
+        embed onsubmit="submitit(this)"
+     end form
+
+
+
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        function clicked(b){
+          b.value = "Top"
+          detail="clicked"
+        }
+        function submitit(form){
+
+	    if (detail=="clicked"){
+            form.screen.value = "caexch"
+            //return false
+          }
+        }
+
+        </script>
+     end jscript
+
+
+
+end screen

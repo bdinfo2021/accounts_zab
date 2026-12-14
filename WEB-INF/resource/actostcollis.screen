@@ -1,0 +1,182 @@
+screen actostcollis
+
+     //sidebar list one
+     sections  form one,list one, jscript myscript
+
+
+     list one
+        caption "List"
+        table actostcolli
+        order xtype,xcampus,xpaymenttype,xpaymentmode
+		select "xtype='IR'"
+        rows 40
+        objects xtype attrib(link "login?screen=actostcollis&command=Show&xtype=?&xcampus=?&xpaymenttype=?&xpaymentmode=?"),~
+                xcampus,xpaymenttype,xpaymentmode,xaccdr,xsubdr,xacccr,xsubcr,xaccvat,xsubvat
+
+    end list
+
+     form one
+        caption "Student Collection To GL Interface"
+        table actostcolli
+        order xcampus,xpaymenttype,xpaymentmode
+		select "xtype='IR'"
+        return "login"
+        layout 4
+        pstyle 3
+        objects Show,Clear,Add,Update,Delete,~
+                *next,Top,Previous,Next,Bottom,"<p>" ,~
+                xtype display(const),~
+           xcampus,xpaymenttype,xpaymentmode,xaccdr,xaccdrdesc,xsubdr,xsubdescdr,xacccr,xacccrdesc,xsubcr,xsubdesccr,~
+		   xaccvat,xaccvatdesc,xsubvat,xsubdescvat,xaccfine,xaccfinedesc,xsubfine,xsubdescfine
+
+        field xaccdr
+			event after
+				set globals(xaccdr)=xaccdr
+				set globals(xacccr)=xacccr
+			end event
+		end field
+		
+        field xaccvatdesc
+          attrib local
+          caption VAT Account Description
+          display const
+          event after
+            set xaccvatdesc=acmst.xdesc("xacc='"+xaccvat+"'")
+          end event
+        end field
+
+        field xaccfinedesc
+          attrib local
+          caption Fine Account Description
+          display const
+          event after
+            set xaccfinedesc=acmst.xdesc("xacc='"+xaccfine+"'")
+          end event
+        end field
+
+        field xsubdescfine
+          attrib local
+          caption Fine Subcode Description
+          display const
+          event after
+            set xsubdescfine=acsub.xdesc("xacc='"+xaccfine+"' and xsub='"+xsubfine+"'")
+          end event
+        end field
+
+        field xsubdescvat
+          attrib local
+          caption VAT Subcode Description
+          display const
+          event after
+            set xsubdescvat=acsub.xdesc("xacc='"+xaccvat+"' and xsub='"+xsubvat+"'")
+          end event
+        end field
+
+        field xaccdrdesc
+          attrib local
+          caption Debit Description
+          display const
+          event after
+            set xaccdrdesc=acmst.xdesc("xacc='"+xaccdr+"'")
+          end event
+        end field
+
+        field xsubdescdr
+          attrib local
+          caption Subcode Description
+          display const
+          event after
+            set xsubdescdr=acsub.xdesc("xacc='"+xaccdr+"' and xsub='"+xsubdr+"'")
+          end event
+        end field
+
+        field xacccrdesc
+          attrib local
+          caption Debit Description
+          display const
+          event after
+            set xacccrdesc=acmst.xdesc("xacc='"+xacccr+"'")
+          end event
+        end field
+
+       field xsubdr
+			pick list xsubdr
+		end field
+		
+        field xsubdesccr
+          attrib local
+          caption Subcode Description
+          display const
+          event after
+            set xsubdesccr=acsub.xdesc("xacc='"+xacccr+"' and xsub='"+xsubcr+"'")
+          end event
+        end field
+
+        field xsubcr
+			pick list xsubcr
+		end field
+		
+		field xtype
+          caption Student Type
+		  pick code
+        end field
+
+        field xpaymentmode
+		  pick "Cash"
+        end field
+
+        field xdesc
+          attrib local
+          caption Description
+          display const
+          event after
+            set xdesc=acmst.xdesc("xacc='"+xacc+"'")
+          end event
+        end field
+
+        field xaccdr
+          display text
+          pick list accdr
+        end field
+
+        field xacccr
+          display text
+          pick list acccr
+        end field
+
+		field add
+			event before
+				set xtype="IR"
+			end event
+		end field
+		
+        //embed onsubmit="return submitit(this)"
+        embed onsubmit="submitit(this)"
+     end form
+
+
+
+
+
+     jscript myscript
+
+        <script language="javascript" type="text/javascript">
+        var detail
+        function clicked(b){
+          b.value = "Top"
+          detail="clicked"
+        }
+        function submitit(form){
+
+	    if (detail=="clicked"){
+            form.screen.value = "caexch"
+            //return false
+          }
+        }
+
+        </script>
+     end jscript
+
+
+
+end screen

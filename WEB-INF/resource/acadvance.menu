@@ -1,0 +1,10 @@
+//General Accounts.menu
+//-------------------------------------------------------------------
+option                           |action
+//-------------------------------------------------------------------
+Advance for Purchase (HO)			|#classPath+"/login?screen=poreqheadercashacc"
+Advance for Purchase (CO) 			|#classPath+"/login?screen=poreqheadercashaccco"
+Advance for C&F 			|#classPath+"/login?screen=poreqheadercashcnf"
+Purchase Advance Adjustment      |#classPath+"/login?screen=pogrnheaderadvadj"
+C&F Advance Adjustment                  |#classPath+"/login?screen=opcashadvheaderadj"
+//-------------------------------------------------------------------

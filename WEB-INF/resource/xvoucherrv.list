@@ -1,0 +1,18 @@
+     list xvoucherrv
+        table acheader
+        order xvoucher desc
+		select "xvoucher like '%"+zvalue+"%' and xlong = 'Transfer from Collection'"
+        navigators alpha
+		rows 15
+		searchselect "xlong = 'Transfer from Collection'"// and left(xcrnnum,2)<>'CR'"	
+        objects xvoucher attrib(link "abc" embed onclick="return updateParent(this:'xvoucher')"), ~
+                xdate,xstatusjv,xyear,xper
+
+
+        //totals "","Totals","","","","",sum,sum
+
+        //headers none
+     end list
+	 
+
+
