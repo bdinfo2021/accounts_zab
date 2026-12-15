@@ -1,0 +1,192 @@
+"VIEW_NAME","VIEW_DEFINITION"
+"acappview","create view acappview (zid,xvoucher,xdate,xstatusjv,xstatus,xyear,xper,xwh,xdesc,xposition,xdesignation)as select a.zid,a.xvoucher,a.xdate,a.xstatusjv,a.xstatus,a.xyear,a.xper,a.xwh,c.xlong,b.xposition,'Preparer' from acheader a join pdmst b on a.zid=b.zid and a.xpreparer=b.xstaff  join branchview c on a.zid=c.zid and a.xwh=c.xcode union all select a.zid,a.xvoucher,a.xdate,a.xstatusjv,a.xstatus,a.xyear,a.xper,a.xwh,c.xlong,b.xposition,'Checker' from acheader a join pdmst b on a.zid=b.zid and a.xcheaker=b.xstaff  join branchview c on a.zid=c.zid and a.xwh=c.xcode union all select a.zid,a.xvoucher,a.xdate,a.xstatusjv,a.xstatus,a.xyear,a.xper,a.xwh,c.xlong,b.xposition,'GM' from acheader a join pdmst b on a.zid=b.zid and a.xgm=b.xstaff  join branchview c on a.zid=c.zid and a.xwh=c.xcode union all select a.zid,a.xvoucher,a.xdate,a.xstatusjv,a.xstatus,a.xyear,a.xper,a.xwh,c.xlong,b.xposition,'DF' from acheader a join pdmst b on a.zid=b.zid and a.xdf=b.xstaff  join branchview c on a.zid=c.zid and a.xwh=c.xcode"
+"acbalview","create view acbalview (zid,xacc,xsub,xyear,xprime,xacctype,xwh,xhwh)as select zid,xacc,xsub,xyear,xprime,(select acmst.xacctype from acmst where acbal.xacc=acmst.xacc and acbal.zid=acmst.zid), xwh,xhwh from acbal"
+"accostcenterbr","create view accostcenterbr (zid,xcode,xlong) as select zid,xcode,xlong from xcodes where xtype='Cost Center' and xhrc1='11'"
+"acdetailview","create view acdetailview (zid, xvoucher,xrow,xacc,xdiv,xsec,xproj,xprime,xbase,xlong,xref,xdateref,xyear,xper,xdate) as select zid,xvoucher,xrow,xacc,xdiv,xsec,xproj,xprime,xbase,xlong,xref,xdateref,(select acheader.xyear from acheader where acdetail.xvoucher=acheader.xvoucher and acdetail.zid=acheader.zid),(select acheader.xper from acheader where acdetail.xvoucher=acheader.xvoucher and acdetail.zid=acheader.zid),(select acheader.xdate from acheader where acdetail.xvoucher=acheader.xvoucher and acdetail.zid=acheader.zid) from acdetail"
+"acfilerefview","create view acfilerefview(xfileref,zid) as Select distinct(xfileref),zid from acheader group by zid,xfileref"
+"acgltrn","create view acgltrn(zid,xtypetrn,xtrn,xdesc) as select zid,xtypetrn,xtrn,xdesc from xtrn where xtypetrn='GL Voucher'"
+"acgroupview","create view acgroupview (zid,xgroup,xdesc,xacctype,xhrc1,xhrc1desc,xhrc2,xhrc2desc,xhrc3,xhrc3desc,xhrc4,xhrc4desc,xhrc5,xhrc5desc,xnum)as select a.zid,a.xgroup,a.xdesc,a.xacctype,a.xhrc1,isnull((select xdesc from achrc1 where zid=a.zid and xhrc1=a.xhrc1),''),a.xhrc2,isnull((select xdesc from achrc2 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2),''),a.xhrc3,isnull((select xdesc from achrc3 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3),''),a.xhrc4,isnull((select xdesc from achrc4 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3 and xhrc4=a.xhrc4),''),a.xhrc5,isnull((select xdesc from achrc4 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3 and xhrc4=a.xhrc4),''),a.xnum from acgroup a"
+"acledmview","create view acledmview (zid,xvoucher,xrow,xacc,xprime,xlong,xref,xdate,xyear,xper,xsub,xwh,xbrname,xhwh,xhdname,xdeptname,xdptname,xdeptcode)as select zid,xvoucher,xrow,xacc,xprime,xlong,xref,xdate,xyear,xper,xsub,xwh,(select xlong from xcodes where xcodes.xtype='Branch' and xcodes.zid=acbal.zid and xcodes.xcode=acbal.xwh),xhwh,(select xlong from xcodes where xcodes.xtype='Branch' and xcodes.zid=acbal.zid and xcodes.xcode=acbal.xhwh),xdeptname,(select xlong from xcodes where xcodes.xtype='Department Name' and xcodes.zid=acbal.zid and xcodes.xcode=acbal.xdeptname),xdeptcode from acbal"
+"acmstbankview","create view acmstbankview (zid,xacc,xdesc)as select zid,xacc,xdesc from acmst where xanc1='Bank'"
+"acmstview","create view acmstview (zid,xacc,xdesc,xacctype,xhrc1,xhrc1desc,xhrc2,xhrc2desc,xhrc3,xhrc3desc,xhrc4,xhrc4desc,xhrc5,xhrc5desc)as select a.zid,a.xacc,a.xdesc,a.xacctype,a.xhrc1,isnull((select xdesc from achrc1 where zid=a.zid and xhrc1=a.xhrc1),''),a.xhrc2,isnull((select xdesc from achrc2 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2),''),a.xhrc3,isnull((select xdesc from achrc3 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3),''),a.xhrc4,isnull((select xdesc from achrc4 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3 and xhrc4=a.xhrc4),''),a.xhrc5,isnull((select xdesc from achrc4 where zid=a.zid and xhrc1=a.xhrc1 and xhrc2=a.xhrc2 and xhrc3=a.xhrc3 and xhrc4=a.xhrc4),'') from acmst a"
+"acpayview","create view acpayview(ztime,zid,xvoucher,xdate,xacc,xdesc,xyear,xper,xprime,xwh,xhwh,xdeptname,xdeptcode) as select b.ztime,b.zid,b.xvoucher,b.xdate,b.xacc,m.xdesc,b.xyear,b.xper,b.xprime,b.xwh,b.xhwh,b.xdeptname,b.xdeptcode from acbal b inner join acmst m on b.zid=m.zid and b.xacc=m.xacc where b.xvoucher in (select acbal.xvoucher from acbal inner join acmst on acbal.zid=acmst.zid and acbal.xacc=acmst.xacc where acmst.xaccusage='Cash') and m.xaccusage<>'Cash' and b.xprime>0 and b.xper>0"
+"acrcvview","create view acrcvview(ztime,zid,xvoucher,xdate,xacc,xdesc,xyear,xper,xprime,xwh,xhwh,xdeptname,xdeptcode) as select b.ztime,b.zid,b.xvoucher,b.xdate,b.xacc,m.xdesc,b.xyear,b.xper,b.xprime,b.xwh,b.xhwh,b.xdeptname,b.xdeptcode from acbal b inner join acmst m on b.zid=m.zid and b.xacc=m.xacc where b.xvoucher in (select acbal.xvoucher from acbal inner join acmst on acbal.zid=acmst.zid and acbal.xacc=acmst.xacc where acmst.xaccusage='Cash') and m.xaccusage<>'Cash' and b.xprime<0 and b.xper>0"
+"acstatusview","CREATE VIEW dbo.acstatusview
+AS
+SELECT DISTINCT zid, xvoucher,
+                             (SELECT        xyear
+                               FROM            dbo.acheader
+                               WHERE        (dbo.acdetail.xvoucher = xvoucher) AND (dbo.acdetail.zid = zid)) AS xyear,
+                             (SELECT        xper
+                               FROM            dbo.acheader AS acheader_3
+                               WHERE        (dbo.acdetail.xvoucher = xvoucher) AND (dbo.acdetail.zid = zid)) AS xper,
+                             (SELECT        xdate
+                               FROM            dbo.acheader AS acheader_2
+                               WHERE        (dbo.acdetail.xvoucher = xvoucher) AND (dbo.acdetail.zid = zid)) AS xdate,
+                             (SELECT        xstatusjv
+                               FROM            dbo.acheader AS acheader_1
+                               WHERE        (dbo.acdetail.xvoucher = xvoucher) AND (dbo.acdetail.zid = zid)) AS xstatusjv
+FROM            dbo.acdetail
+"
+"acsttranscancelview","CREATE VIEW dbo.acsttranscancelview
+AS
+SELECT        zid, xvoucher, xdate, xstudent_type, xstudent_campus, xpayment_type, xpayment_mode, xamount, CONVERT(DECIMAL(10, 2), xfine) AS xfine, CONVERT(DECIMAL(10, 2), xvat) AS xvat
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT 100010 as zid,a.xvoucher,
+           a.transaction_date as xdate,
+           stcat.name as xstudent_type,
+           stcam.name as xstudent_campus,
+           ffcat.name as xpayment_type,
+           a.payment_mode as xpayment_mode,
+           sum((a.amount-a.fine_amount)) as xamount,
+           sum(a.fine_amount) as xfine,
+           sum(a.vatamount) as xvat
+           FROM fedena.finance_transactions a
+           join fedena.students st on a.payee_id=st.id
+           join fedena.student_categories stcat on st.student_category_id=stcat.id
+           join fedena.student_campus stcam on st.student_campus_id=stcam.id
+           join fedena.finance_fees ffees on a.finance_id=ffees.id
+           join fedena.finance_fee_collections ffcoll on ffees.fee_collection_id=ffcoll.id
+           join fedena.finance_fee_categories ffcat on ffcoll.fee_category_id=ffcat.id
+		   where  ifnull(a.statustrn,0)=1
+           group by zid,xvoucher,xdate,xstudent_type,xstudent_campus,xpayment_type,xpayment_mode
+           ')
+                          AS derivedtbl_1
+"
+"acsubcrview","create view acsubcrview (zid,xsub,xorg,xmadd,xaccusage,xacccr,xbank,count,xtypeobj)as select a.zid,a.xcus,a.xorg,a.xmadd,'AR',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AR' WHERE a.xtype in ('Customer','Buyer') union all select a.zid,a.xcus,a.xorg,a.xmadd,'AP',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AP' WHERE a.xtype='Supplier' union all select a.zid,a.xstaff,a.xname,a.xdesignation,'Advance',b.xacc,b.xacc,0,'' from pdmst a join acmst b on a.zid=b.zid and b.xaccusage='Advance' union all select a.zid,a.xcode,a.xlong,'','Expense',b.xacc,b.xacc,0,'' from xcodes a join acmst b on a.zid=b.zid and b.xaccusage='Expense' WHERE a.xtype in ('Cost Center','Department Name') union all select zid,xsub,xdesc,'','',xacc,xacc,0,xtypeobj from acsub"
+"acsubdrview","create view acsubdrview (zid,xsub,xorg,xmadd,xaccusage,xaccdr,xbank,count,xtypeobj)as select a.zid,a.xcus,a.xorg,a.xmadd,'AR',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AR' WHERE a.xtype in ('Customer','Buyer') union all select a.zid,a.xcus,a.xorg,a.xmadd,'AP',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AP' WHERE a.xtype='Supplier' union all select a.zid,a.xstaff,a.xname,a.xdesignation,'Advance',b.xacc,b.xacc,0,'' from pdmst a join acmst b on a.zid=b.zid and b.xaccusage='Advance' union all select a.zid,a.xcode,a.xlong,'','Expense',b.xacc,b.xacc,0,'' from xcodes a join acmst b on a.zid=b.zid and b.xaccusage='Expense' WHERE a.xtype in ('Cost Center','Department Name') union all select zid,xsub,xdesc,'','',xacc,xacc,0,xtypeobj from acsub"
+"acsubfineview","create view acsubfineview (zid,xsub,xorg,xmadd,xaccusage,xaccfine,xbank,count,xtypeobj)as select a.zid,a.xcus,a.xorg,a.xmadd,'AR',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AR' WHERE a.xtype in ('Customer','Buyer') union all select a.zid,a.xcus,a.xorg,a.xmadd,'AP',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AP' WHERE a.xtype='Supplier' union all select a.zid,a.xstaff,a.xname,a.xdesignation,'Advance',b.xacc,b.xacc,0,'' from pdmst a join acmst b on a.zid=b.zid and b.xaccusage='Advance' union all select a.zid,a.xcode,a.xlong,'','Expense',b.xacc,b.xacc,0,'' from xcodes a join acmst b on a.zid=b.zid and b.xaccusage='Expense' WHERE a.xtype in ('Cost Center','Department Name') union all select zid,xsub,xdesc,'','',xacc,xacc,0,xtypeobj from acsub"
+"acsubvatview","create view acsubvatview (zid,xsub,xorg,xmadd,xaccusage,xaccvat,xbank,count,xtypeobj)as select a.zid,a.xcus,a.xorg,a.xmadd,'AR',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AR' WHERE a.xtype in ('Customer','Buyer') union all select a.zid,a.xcus,a.xorg,a.xmadd,'AP',b.xacc,b.xacc,0,'' from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AP' WHERE a.xtype='Supplier' union all select a.zid,a.xstaff,a.xname,a.xdesignation,'Advance',b.xacc,b.xacc,0,'' from pdmst a join acmst b on a.zid=b.zid and b.xaccusage='Advance' union all select a.zid,a.xcode,a.xlong,'','Expense',b.xacc,b.xacc,0,'' from xcodes a join acmst b on a.zid=b.zid and b.xaccusage='Expense' WHERE a.xtype in ('Cost Center','Department Name') union all select zid,xsub,xdesc,'','',xacc,xacc,0,xtypeobj from acsub"
+"acsubview","create view acsubview (zid,xsub,xorg,xmadd,xaccusage,xacc,xbank,count)as select a.zid,a.xcus,a.xorg,a.xmadd,'AR',b.xacc,b.xacc,0 from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AR' WHERE a.xtype in ('Customer','Buyer') union all select a.zid,a.xcus,a.xorg,a.xmadd,'AP',b.xacc,b.xacc,0 from cacus a join acmst b on a.zid=b.zid and b.xaccusage='AP' WHERE a.xtype='Supplier' union all select a.zid,a.xstaff,a.xname,a.xdesignation,'Advance',b.xacc,b.xacc,0 from pdmst a join acmst b on a.zid=b.zid and b.xaccusage='Advance' union all select zid,xsub,xdesc,'','',xacc,xacc,0 from acsub"
+"actopsheetexp","CREATE VIEW dbo.actopsheetexp
+AS
+SELECT        b.zauserid, b.zid, b.xvoucher, b.xdate, a.xacc, a.xsub, c.xdesc, b.xlong, a.xprime, c.xstudenttype
+FROM            dbo.acdetail AS a INNER JOIN
+                         dbo.acheader AS b ON a.zid = b.zid AND a.xvoucher = b.xvoucher INNER JOIN
+                         dbo.acmst AS c ON a.zid = c.zid AND a.xacc = c.xacc
+WHERE        (a.zid = 100010) AND (a.xacc NOT IN ('12007', '13001')) AND (LEFT(b.xvoucher, 2) = 'CV') AND (a.xvoucher IN
+                             (SELECT DISTINCT xvoucher
+                               FROM            dbo.acdetail
+                               WHERE        (zid = 100010) AND (xacc IN ('12007', '13001'))))
+"
+"actrndescview","CREATE VIEW actrndescview(zid,xtypetrn, xtrn, xaction, xdesc) AS SELECT a.zid,b.xtypetrn,b.xtrn,b.xaction,b.xdesc FROM zbusiness a JOIN xtrn b ON a.zid=b.zid WHERE b.xtypetrn='GL Voucher'"
+"branchview","CREATE VIEW branchview(zid,xtype,xlong,xcode,xmadd,xphone,xfax,xemail,xtypeobj) AS SELECT a.zid,b.xtype,b.xlong,b.xcode,b.xmadd,b.xphone,b.xfax,b.xemail,b.xtypeobj FROM zbusiness a JOIN xcodes b ON a.zid=b.zid WHERE b.xtype='Branch'"
+"caareaview","create view caareaview (zid,xtype,xcode)as select zid,xtype,xcode from xcodes where xtype = 'Area'"
+"pdsign1","create view pdsign1(zid,xstaff,xname,xdeptname,xposition,xsignature,xsignatory) as select zid,xstaff,xname,xdeptname,xposition,xsignature,xsignatory from pdmst"
+"student_typeview","CREATE VIEW dbo.student_typeview
+AS
+SELECT        stype, ptype, tcampus
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT sct.name as stype,
+						  pt.name as ptype,
+						  scm.name as tcampus
+						 FROM fedena.student_categories sct
+						 join fedena.finance_fee_categories pt on pt.school_id=sct.school_id
+						 join fedena.student_campus scm on scm.school_id=pt.school_id
+						            group by stype,ptype,tcampus
+           ')
+                          AS derivedtbl_1
+"
+"student_zabgli","CREATE VIEW dbo.student_zabgli
+AS
+SELECT        zid, xyear, xper, xstudent_type, xstudent_campus, xpayment_type, xpayment_mode, xamount, xfine, xvat
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT 100010 as zid,
+           year(a.transaction_date) as xyear,
+           month(a.transaction_date) as xper,
+           stcat.name as xstudent_type,
+           stcam.name as xstudent_campus,
+           ffcat.name as xpayment_type,
+           a.payment_mode as xpayment_mode,
+           sum((a.amount-a.fine_amount)) as xamount,
+           sum(a.fine_amount) as xfine,
+           sum(a.vatamount) as xvat
+           FROM fedena.finance_transactions a
+           join fedena.students st on a.payee_id=st.id
+           join fedena.student_categories stcat on st.student_category_id=stcat.id
+           join fedena.student_campus stcam on st.student_campus_id=stcam.id
+           join fedena.finance_fee_collections ffcoll on a.category_id=ffcoll.id
+           join fedena.finance_fee_categories ffcat on ffcoll.fee_category_id=ffcat.id
+           group by year(a.transaction_date),month(a.transaction_date),stcat.name,xstudent_campus,xpayment_type
+           ')
+                          AS derivedtbl_1
+"
+"student_zabgli_1","CREATE VIEW dbo.student_zabgli_1
+AS
+SELECT        year, period, Student_Type, Student_Campus, payment_mode, Amount, fine, vat
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT 
+           year(a.transaction_date) as year,
+           month(a.transaction_date) as period,
+           stcat.name as Student_Type,
+           stcam.name as Student_Campus,
+           ffcat.name as payment_type,
+           a.payment_mode as payment_mode,
+           sum((a.amount-a.fine_amount)) as Amount,
+           sum(a.fine_amount) as fine,
+           sum(a.vatamount) as vat
+           FROM fedena.finance_transactions a
+           join fedena.students st on a.payee_id=st.id
+           join fedena.student_categories stcat on st.student_category_id=stcat.id
+           join fedena.student_campus stcam on st.student_campus_id=stcam.id
+           join fedena.finance_fee_collections ffcoll on a.category_id=ffcoll.id
+           join fedena.finance_fee_categories ffcat on ffcoll.fee_category_id=ffcat.id
+           group by year(a.transaction_date),month(a.transaction_date),stcat.name,Student_Campus,payment_type
+           ')
+                          AS derivedtbl_1
+"
+"studentcollview","CREATE VIEW dbo.studentcollview
+AS
+SELECT        zid, xvoucher, xdate, xstudent_type, xstudent_campus, xpayment_type, xpayment_mode, xamount, xfine, xvat
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT 100010 as zid,a.xvoucher,
+           a.transaction_date as xdate,
+           stcat.name as xstudent_type,
+           stcam.name as xstudent_campus,
+           ffcat.name as xpayment_type,
+           a.payment_mode as xpayment_mode,
+           sum((a.amount-a.fine_amount)) as xamount,
+           sum(a.fine_amount) as xfine,
+           sum(a.vatamount) as xvat
+           FROM fedena.finance_transactions a
+           join fedena.students st on a.payee_id=st.id
+           join fedena.student_categories stcat on st.student_category_id=stcat.id
+           join fedena.student_campus stcam on st.student_campus_id=stcam.id
+           join fedena.finance_fees ffees on a.finance_id=ffees.id
+           join fedena.finance_fee_collections ffcoll on ffees.fee_collection_id=ffcoll.id
+           join fedena.finance_fee_categories ffcat on ffcoll.fee_category_id=ffcat.id
+   		   where  a.statustrn=1
+           group by zid,xvoucher,xdate,xstudent_type,xstudent_campus,xpayment_type,xpayment_mode
+           ')
+                          AS derivedtbl_1
+"
+"studenttogldateview","CREATE VIEW dbo.studenttogldateview
+AS
+SELECT        zid, xvoucher, xdate, xstudent_type, xstudent_campus, xpayment_type, xpayment_mode, xamount, CONVERT(DECIMAL(10, 2), xfine) AS xfine, CONVERT(DECIMAL(10, 2), xvat) AS xvat
+FROM            OPENQUERY(SQLCORE, 
+                         'SELECT 100010 as zid,a.xvoucher,
+           a.transaction_date as xdate,
+           stcat.name as xstudent_type,
+           stcam.name as xstudent_campus,
+           ffcat.name as xpayment_type,
+           a.payment_mode as xpayment_mode,
+           sum((a.amount-a.fine_amount)) as xamount,
+           sum(a.fine_amount) as xfine,
+           sum(a.vatamount) as xvat
+           FROM fedena.finance_transactions a
+           join fedena.finance_fees ffees on a.finance_id=ffees.id
+           join fedena.finance_fee_collections ffcoll on ffees.fee_collection_id=ffcoll.id
+           join fedena.finance_fee_categories ffcat on ffcoll.fee_category_id=ffcat.id
+           join fedena.student_categories stcat on ffees.student_category_id=stcat.id
+           join fedena.student_campus stcam on ffees.student_campus_id=stcam.id
+		   where  ifnull(a.statustrn,0)<>1 and a.finance_type=""FinanceFee""
+           group by zid,xvoucher,xdate,xstudent_type,xstudent_campus,xpayment_type,xpayment_mode
+           ')
+                          AS derivedtbl_1
+"
+"xpirefview","CREATE VIEW dbo.xpirefview
+AS
+SELECT     a.zid, a.xordernum, a.xpiref, a.xpidate, a.xcus, b.xorg
+FROM         dbo.opordheader AS a INNER JOIN
+                      dbo.cacus AS b ON a.zid = b.zid AND a.xcus = b.xcus
+"
