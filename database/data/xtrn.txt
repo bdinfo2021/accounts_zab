@@ -1,0 +1,11 @@
+zid|xtrn|xdesc|zactive
+---|----|-----|-------
+100010|BD--|Bank Deposit|1
+100010|BP--|Bank Payment|1
+100010|CR--|Cash Receive|1
+100010|CV--|Contra Voucher|1
+100010|DV--|Debit Voucher|1
+100010|JV--|Journal Voucher|1
+100010|OB--|Opening Balance|1
+100010|PV--|Payment Voucher|1
+100010|RV--|Receive Voucher|1
