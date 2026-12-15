@@ -1,0 +1,77 @@
+ztime|zutime|zauserid|zuuserid|zid|xyear|xper|xtype|xcampus|xpaymenttype|xpaymentmode|xaccdr|xsubdr|xacccr|xsubcr|xaccvat|xsubvat|xaccfine|xsubfine
+-----|------|--------|--------|---|-----|----|-----|-------|------------|------------|------|------|------|------|-------|-------|--------|--------
+2017-02-06 11:14:53.030|2017-05-02 11:49:31.730|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Gulshan Campus|Admission Fee|Cash|14001||34105|0001|28001||34105|0004
+2017-02-06 11:19:00.260|2017-05-02 11:50:01.057|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Gulshan Campus|Annual Fee|Cash|14001||34105|0002|28001||34105|0004
+2019-11-12 14:00:31.890|NULL|admin|NULL|100010|NULL|NULL|FD|Junior School, Gulshan Campus|Elective Subject|Cash|14001||34105|0006|28001||34105|0004
+2017-02-06 12:17:14.770|2017-05-08 12:52:22.103|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Gulshan Campus|Security Deposit|Cash|14001||28002|0005||||
+2017-05-08 12:54:02.667|NULL|mohiuddin|NULL|100010|NULL|NULL|FD|Junior School, Gulshan Campus|Term Fee|Cash|14001||34105|0003|28001||34105|0004
+2016-11-09 13:54:49.123|2017-05-04 14:51:53.547|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Uttara Campus|Admission Fee|Cash|14001||34102|0001|28001||34102|0004
+2016-11-09 13:53:59.757|2017-05-04 14:52:36.857|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Uttara Campus|Annual Fee|Cash|14001||34102|0002|28001||34102|0004
+2019-11-12 14:05:21.970|NULL|admin|NULL|100010|NULL|NULL|FD|Junior School, Uttara Campus|Elective Subject|Cash|14001||34102|0006|28001||34102|0004
+2017-02-06 12:17:20.503|2017-05-04 14:55:32.577|admin|mohiuddin|100010|NULL|NULL|FD|Junior School, Uttara Campus|Security Deposit|Cash|14001||28002|0002||||
+2017-05-08 12:54:57.353|NULL|mohiuddin|NULL|100010|NULL|NULL|FD|Junior School, Uttara Campus|Term Fee|Cash|14001||34102|0003|28001||34102|0004
+2017-02-06 11:05:35.390|2017-05-04 14:55:42.907|admin|mohiuddin|100010|NULL|NULL|FD|Middle School, Gulshan Campus|Admission Fee|Cash|14001||34103|0001|28001||34103|0004
+2017-02-06 11:06:38.577|2017-05-04 14:58:40.717|admin|mohiuddin|100010|NULL|NULL|FD|Middle School, Gulshan Campus|Annual Fee|Cash|14001||34103|0001|28001||34103|0004
+2019-11-12 14:06:39.533|NULL|admin|NULL|100010|NULL|NULL|FD|Middle School, Gulshan Campus|Elective Subject|Cash|14001||34103|0006|28001||34103|0004
+2017-02-06 12:17:27.957|2017-05-04 14:59:19.327|admin|mohiuddin|100010|NULL|NULL|FD|Middle School, Gulshan Campus|Security Deposit|Cash|14001||28002|0003||||
+2017-05-08 12:55:17.573|NULL|mohiuddin|NULL|100010|NULL|NULL|FD|Middle School, Gulshan Campus|Term Fee|Cash|14001||34103|0003|28001||34103|0004
+2017-02-06 11:08:45.547|2017-05-04 14:59:59.623|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Gulshan Campus|Admission Fee|Cash|14001||34104|0001|28001||34104|0004
+2017-02-06 11:09:08.547|2017-05-04 15:00:28.047|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Gulshan Campus|Annual Fee|Cash|14001||34104|0002|28001||34104|0004
+2019-11-12 14:07:08.283|NULL|admin|NULL|100010|NULL|NULL|FD|Senior School, Gulshan Campus|Elective Subject|Cash|14001||34104|0006|28001||34104|0004
+2017-02-06 12:17:32.487|2017-05-04 15:00:59.780|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Gulshan Campus|Security Deposit|Cash|14001||28002|0004||||
+2017-05-08 12:55:37.620|NULL|mohiuddin|NULL|100010|NULL|NULL|FD|Senior School, Gulshan Campus|Term Fee|Cash|14001||34104|0003|28001||34104|0004
+2016-11-09 13:55:10.057|2017-05-04 15:01:28.843|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Uttara Campus|Admission Fee|Cash|14001||34101|0001|28001||34101|0004
+2016-11-09 13:56:15.537|2017-04-30 10:37:35.663|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Uttara Campus|Annual Fee|Cash|14001||34101|0002|28001||34101|0004
+2019-11-12 14:07:48.047|NULL|admin|NULL|100010|NULL|NULL|FD|Senior School, Uttara Campus|Elective Subject|Cash|14001||34101|0006|28001||34101|0004
+2017-02-06 12:17:36.787|2017-05-04 15:02:02.780|admin|mohiuddin|100010|NULL|NULL|FD|Senior School, Uttara Campus|Security Deposit|Cash|14001||28002|0001||||
+2017-05-08 12:58:45.947|NULL|mohiuddin|NULL|100010|NULL|NULL|FD|Senior School, Uttara Campus|Term Fee|Cash|14001||34101|0003|28001||34101|0004
+2017-02-06 11:29:53.887|2017-05-06 11:30:40.000|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Gulshan Campus|Admission Fee|Cash|13001||33105|0001|24005|0001|33105|0004
+2017-02-06 11:29:35.057|2017-05-06 11:30:23.437|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Gulshan Campus|Annual Fee|Cash|13001||33105|0002|24005|0001|33105|0004
+2019-11-12 15:02:15.120|NULL|admin|NULL|100010|NULL|NULL|IR|Junior School, Gulshan Campus|Elective Subject|Cash|13001||33105|0006|24005||33105|0004
+2017-02-06 11:48:33.107|2017-05-04 13:47:56.963|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Gulshan Campus|Security Deposit|Cash|13001||24004|0005||||
+2017-02-06 11:29:12.277|2017-05-04 14:08:40.840|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Gulshan Campus|Term Fee|Cash|13001||33105|0003|24005|0001|33105|0004
+2016-11-09 14:02:19.737|2017-05-06 11:31:18.703|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Uttara Campus|Admission Fee|Cash|13001||33102|0001|24005|0002|33102|0004
+2016-11-09 14:02:24.037|2017-05-06 11:31:33.000|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Uttara Campus|Annual Fee|Cash|13001||33102|0002|24005|0002|33102|0004
+2019-11-13 10:00:21.230|NULL|admin|NULL|100010|NULL|NULL|IR|Junior School, Uttara Campus|Elective Subject|Cash|13001||33102|0006|24005||33102|0004
+2017-02-06 11:48:41.593|2017-05-04 14:06:56.590|admin|mohiuddin|100010|NULL|NULL|IR|Junior School, Uttara Campus|Security Deposit|Cash|13001||24004|0002||||
+2016-11-09 14:02:29.997|2026-06-16 16:33:09.220|admin|admin|100010|NULL|NULL|IR|Junior School, Uttara Campus|Term Fee|Cash|13001||33102|0003|24005|0002|33102|0004
+2017-02-06 11:27:47.840|2017-05-04 14:10:37.950|admin|mohiuddin|100010|NULL|NULL|IR|Middle School, Gulshan Campus|Admission Fee|Cash|13001||33103|0001|24005|0003|33103|0004
+2017-02-06 11:28:10.543|2017-05-04 14:11:01.433|admin|mohiuddin|100010|NULL|NULL|IR|Middle School, Gulshan Campus|Annual Fee|Cash|13001||33103|0002|24005|0003|33103|0004
+2019-11-13 10:01:10.917|NULL|admin|NULL|100010|NULL|NULL|IR|Middle School, Gulshan Campus|Elective Subject|Cash|13001||33103|0006|24005||33103|0004
+2017-02-06 11:48:49.530|2017-05-04 14:12:10.450|admin|mohiuddin|100010|NULL|NULL|IR|Middle School, Gulshan Campus|Security Deposit|Cash|13001||24004|0003||||
+2017-02-06 11:28:35.463|2019-04-01 16:27:16.230|admin|admin|100010|NULL|NULL|IR|Middle School, Gulshan Campus|Term Fee|Cash|13001||33103|0003|24005|0003|33103|0004
+2017-02-06 11:25:39.103|2017-05-04 14:13:46.863|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Gulshan Campus|Admission Fee|Cash|13001||33104|0001|24005|0004|33104|0004
+2017-02-06 11:26:23.073|2017-05-04 14:14:11.083|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Gulshan Campus|Annual Fee|Cash|13001||33104|0002|24005|0004|33104|0004
+2019-11-13 10:01:44.137|NULL|admin|NULL|100010|NULL|NULL|IR|Senior School, Gulshan Campus|Elective Subject|Cash|13001||33104|0006|24005||33104|0004
+2017-02-06 11:49:00.217|2017-05-04 14:14:55.647|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Gulshan Campus|Security Deposit|Cash|13001||24004|0004||||
+2017-02-06 11:26:54.667|2017-05-04 14:15:42.240|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Gulshan Campus|Term Fee|Cash|13001||33104|0003|24005|0004|33104|0004
+2016-11-09 14:03:05.160|2017-05-04 14:16:29.583|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Uttara Campus|Admission Fee|Cash|13001||33101|0001|24005|0001|33101|0004
+2016-11-09 14:03:08.437|2017-05-06 11:32:29.813|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Uttara Campus|Annual Fee|Cash|12007||33101|0002|24005|0001|33101|0004
+2019-11-12 14:10:27.657|NULL|admin|NULL|100010|NULL|NULL|IR|Senior School, Uttara Campus|Elective Subject|Cash|13001||33101|0006|24005||33101|0004
+2017-02-06 11:49:04.763|2017-05-04 14:17:24.510|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Uttara Campus|Security Deposit|Cash|13001||24004|0001||||
+2016-11-09 14:03:13.903|2017-05-04 14:17:42.807|admin|mohiuddin|100010|NULL|NULL|IR|Senior School, Uttara Campus|Term Fee|Cash|13001||33101|0003|24005|0001|33101|0004
+2017-02-06 11:30:39.933|2017-05-08 13:11:07.887|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Gulshan Campus|Admission Fee|Cash|12007||31105|0001|23010|0005|31105|0004
+2017-02-06 11:31:11.527|2017-05-08 13:10:49.153|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Gulshan Campus|Annual Fee|Cash|12007||31105|0002|23010|0005|31105|0004
+2019-11-13 10:06:30.670|NULL|admin|NULL|100010|NULL|NULL|RR|Junior School, Gulshan Campus|Elective Subject|Cash|12007||31105|0006|23010|0005|31105|0004
+2017-02-06 11:50:38.357|2017-05-03 11:21:17.653|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Gulshan Campus|Security Deposit|Cash|12007||23011|0005||||
+2017-02-06 11:31:29.903|2017-05-08 13:10:34.090|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Gulshan Campus|Term Fee|Cash|12007||31105|0003|23010|0005|31105|0004
+2016-11-09 13:57:17.807|2017-05-08 13:06:30.840|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Uttara Campus|Admission Fee|Cash|12007||31102|0001|23010|0002|31102|0004
+2016-11-09 13:59:37.957|2017-05-08 13:06:02.370|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Uttara Campus|Annual Fee|Cash|12007||31102|0002|23010|0002|31102|0004
+2019-11-13 10:06:59.777|NULL|admin|NULL|100010|NULL|NULL|RR|Junior School, Uttara Campus|Elective Subject|Cash|12007||31102|0006|23010|0002|31102|0004
+2017-02-06 11:50:34.577|2017-05-04 14:22:53.230|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Uttara Campus|Security Deposit|Cash|12007||23011|0002||||
+2016-11-09 13:59:44.337|2017-05-08 13:05:33.513|admin|mohiuddin|100010|NULL|NULL|RR|Junior School, Uttara Campus|Term Fee|Cash|12007||31102|0003|23010|0002|31102|0004
+2017-02-06 11:33:25.497|2017-05-08 13:07:18.027|admin|mohiuddin|100010|NULL|NULL|RR|Middle School, Gulshan Campus|Admission Fee|Cash|12007||31103|0001|23010|0003|31103|0004
+2017-02-06 11:32:15.260|2017-05-08 13:07:33.917|admin|mohiuddin|100010|NULL|NULL|RR|Middle School, Gulshan Campus|Annual Fee|Cash|12007||31103|0002|23010|0003|31103|0004
+2019-11-13 10:07:43.170|NULL|admin|NULL|100010|NULL|NULL|RR|Middle School, Gulshan Campus|Elective Subject|Cash|12007||31103|0006|23010|0003|31103|0004
+2017-02-06 11:50:30.903|2017-05-04 14:24:34.183|admin|mohiuddin|100010|NULL|NULL|RR|Middle School, Gulshan Campus|Security Deposit|Cash|12007||23011|0003||||
+2017-02-06 11:32:00.637|2017-05-08 13:07:49.747|admin|mohiuddin|100010|NULL|NULL|RR|Middle School, Gulshan Campus|Term Fee|Cash|12007||31103|0003|23010|0003|31103|0004
+2017-02-06 11:33:49.043|2017-05-08 13:09:02.810|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Gulshan Campus|Admission Fee|Cash|12007||31104|0001|23010|0004|31104|0004
+2017-02-06 11:34:20.653|2017-05-08 13:09:20.730|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Gulshan Campus|Annual Fee|Cash|12007||31104|0002|23010|0004|31104|0004
+2019-11-13 10:08:02.887|NULL|admin|NULL|100010|NULL|NULL|RR|Senior School, Gulshan Campus|Elective Subject|Cash|12007||31104|0006|23010|0004|31104|0004
+2017-02-06 11:50:25.873|2017-05-04 14:26:43.370|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Gulshan Campus|Security Deposit|Cash|12007||23011|0004||||
+2017-02-06 11:35:23.810|2017-05-08 13:09:38.967|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Gulshan Campus|Term Fee|Cash|12007||31104|0003|23010|0004|31104|0004
+2016-11-09 13:57:20.670|2017-05-08 13:04:11.590|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Uttara Campus|Admission Fee|Cash|12007||31101|0001|23010|0001|31101|0004
+2016-11-09 13:57:37.070|2017-05-08 13:04:43.763|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Uttara Campus|Annual Fee|Cash|12007||31101|0002|23010|0001|31101|0004
+2019-11-13 10:08:22.123|NULL|admin|NULL|100010|NULL|NULL|RR|Senior School, Uttara Campus|Elective Subject|Cash|12007||31101|0006|23010|0001|31101|0004
+2017-02-06 11:50:17.890|2017-05-04 14:28:18.260|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Uttara Campus|Security Deposit|Cash|12007||23011|0001||||
+2016-11-09 13:58:17.087|2017-05-08 13:03:32.967|admin|mohiuddin|100010|NULL|NULL|RR|Senior School, Uttara Campus|Term Fee|Cash|12007||31101|0003|23010|0001|31101|0004

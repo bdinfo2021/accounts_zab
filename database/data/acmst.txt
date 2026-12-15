@@ -1,0 +1,120 @@
+zid|xacc|xdesc|xacctype|xaccusage|xaccgroup|xhrc1|xhrc2|xhrc3|xhrc4|xhrc5|xsub|xstudenttype
+---|----|-----|--------|---------|---------|-----|-----|-----|-----|-----|----|------------
+100010|11101|Air Condition|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11102|Boundary Wall|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11103|Building|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11104|Computers|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11105|Motor Vehicles|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11106|Electrical Installation|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11107|Electrical Generator|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11108|Equipments|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11109|Furniture & Fixture|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11110|Gas & Water Line Installation|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11111|Laboratory Equipment|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11112|Land|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11113|Land & Development|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11114|Software|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11115|Painting & Showpiece|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11116|Telephone & Mobile Set|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11117|Printer|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11118|Solar Power System|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11119|Land|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11120|Laboratory Equipment|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11121|Motor Vehicle|Asset|Ledger|NULL|11000|11100||NULL|NULL|NULL|RR
+100010|11201|Invest|Asset|Ledger|NULL|11000|11200||NULL|NULL|NULL|RR
+100010|11301|Goodwill|Asset|Ledger|NULL|11000|11300||NULL|NULL|NULL|RR
+100010|11302|Capital Work-in-Progress|Asset|Ledger|NULL|11000|11300||NULL|NULL|NULL|RR
+100010|12001|Advances, Deposits and Prepayments|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12002|Advance Tax|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12003|Accounts Receivable|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12004|Other Receivable|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12005|Loan to MD|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12006|Short Term Investments|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12007|Cash in Hand|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12008|Cash at Bank|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12009|IOU|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12010|Student Fee Receivable|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|12011|Petty Cash|Asset|Ledger|NULL|12000|||NULL|NULL|NULL|RR
+100010|13001|Cash in Hand  (IR)|Asset|Ledger|NULL|13000|||NULL|NULL|NULL|IR
+100010|13002|Loans To BITL  (IR)|Asset|Ledger|NULL|13000|||NULL|NULL|NULL|IR
+100010|14001|Cash in Hand (FD)|Asset|Ledger|NULL|14000|||NULL|NULL|NULL|FD
+100010|21001|Share Holders Equity|Liability|Ledger|NULL|21000|||NULL|NULL|NULL|RR
+100010|21002|Share Money Deposit|Liability|Ledger|NULL|21000|||NULL|NULL|NULL|RR
+100010|21003|General Reserve|Liability|Ledger|NULL|21000|||NULL|NULL|NULL|RR
+100010|21004|Retained Earnings|Liability|Ledger|NULL|21000|||NULL|NULL|NULL|RR
+100010|22001|Long Term Loan from Bank|Liability|Ledger|NULL|22000|||NULL|NULL|NULL|RR
+100010|22002|Long Term Loan from other Bank/NBF|Liability|Ledger|NULL|22000|||NULL|NULL|NULL|RR
+100010|22003|Accumulated Depreciation|Liability|Ledger|NULL|22000|||NULL|NULL|NULL|RR
+100010|23001|Accounts Payable|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23002|Short Term Loan|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23003|Liabilities for Expenses|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23004|Provision for Income Tax|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23005|TDS Payable|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23006|VAT Payable|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23007|Loan from Madam|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23008|Other Liabilities|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23009|Bank Overdraft|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23010|VAT Payable on Student fees|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23011|Security Deposit Liability|Liability|Ledger|NULL|23000|||NULL|NULL|NULL|RR
+100010|23101|Senior School Uttara Advance Fee collection|Liability|Ledger|NULL|23000|23100||NULL|NULL|NULL|RR
+100010|23102|Junior School Uttara Advance Fee collection|Liability|Ledger|NULL|23000|23100||NULL|NULL|NULL|RR
+100010|23103|Middle School Gulshan Advance Fee collection|Liability|Ledger|NULL|23000|23100||NULL|NULL|NULL|RR
+100010|23104|Senior School Gulshan Advance Fee collection|Liability|Ledger|NULL|23000|23100||NULL|NULL|NULL|RR
+100010|23105|Junior School Gulshan Advance Fee collection|Liability|Ledger|NULL|23000|23100||NULL|NULL|NULL|RR
+100010|24001|Loan from BITL (IR)|Liability|Ledger|NULL|24000|||NULL|NULL|NULL|IR
+100010|24002|Retained Earning (IR)|Liability|Ledger|NULL|24000|||NULL|NULL|NULL|IR
+100010|24003|Security Deposit (IR)|Liability|Ledger|NULL|24000|||NULL|NULL|NULL|IR
+100010|24004|Security Deposit (IR)|Liability|Ledger|NULL|24000|||NULL|NULL|NULL|IR
+100010|24005|VAT Payable on Student fees (IR)|Liability|Ledger|NULL|24000|||NULL|NULL|NULL|IR
+100010|24401|Senior School Uttara Advance Fee collection (IR)|Liability|Ledger|NULL|24000|24400||NULL|NULL|NULL|IR
+100010|24402|Junior School Uttara Advance Fee collection (IR)|Liability|Ledger|NULL|24000|24400||NULL|NULL|NULL|IR
+100010|24403|Middle School Gulshan Advance Fee collection (IR)|Liability|Ledger|NULL|24000|24400||NULL|NULL|NULL|IR
+100010|24404|Senior School Gulshan Advance Fee collection (IR)|Liability|Ledger|NULL|24000|24400||NULL|NULL|NULL|IR
+100010|24405|Junior School Gulshan Advance Fee collection (IR)|Liability|Ledger|NULL|24000|24400||NULL|NULL|NULL|IR
+100010|28001|VAT Payable on Student fees|Liability|Ledger|NULL|28000|||NULL|NULL|NULL|FD
+100010|28002|Security Deposit Liability (FD)|Liability|Ledger|NULL|28000|||NULL|NULL|NULL|FD
+100010|31101|Senior School Uttara Fees Collection|Income|Ledger|NULL|31000|31100||NULL|NULL|NULL|RR
+100010|31102|Junior School Uttara Fees Collection|Income|Ledger|NULL|31000|31100||NULL|NULL|NULL|RR
+100010|31103|Middle School Gulshan Fees Collection|Income|Ledger|NULL|31000|31100||NULL|NULL|NULL|RR
+100010|31104|Senior School Gulshan Fees Collection|Income|Ledger|NULL|31000|31100||NULL|NULL|NULL|RR
+100010|31105|Junior School Gulshan Fees Collection|Income|Ledger|NULL|31000|31100||NULL|NULL|NULL|RR
+100010|32001|Sales of Books & Stationaries|Income|Ledger|NULL|32000|||NULL|NULL|NULL|RR
+100010|32002|Interest Income|Income|Ledger|NULL|32000|||NULL|NULL|NULL|RR
+100010|32003|Other Income|Income|Ledger|NULL|32000|||NULL|NULL|NULL|RR
+100010|33101|Senior School Uttara Fees collection (IR)|Income|Ledger|NULL|33000|33100||NULL|NULL|NULL|IR
+100010|33102|Junior School Uttara Fees collection (IR)|Income|Ledger|NULL|33000|33100||NULL|NULL|NULL|IR
+100010|33103|Middle School Gulshan Fees collection (IR)|Income|Ledger|NULL|33000|33100||NULL|NULL|NULL|IR
+100010|33104|Senior School Gulshan Fees collection (IR)|Income|Ledger|NULL|33000|33100||NULL|NULL|NULL|IR
+100010|33105|Junior School Gulshan Fees collection (IR)|Income|Ledger|NULL|33000|33100||NULL|NULL|NULL|IR
+100010|33201|Other Income (IR)|Income|Ledger|NULL|33000|33200||NULL|NULL|NULL|IR
+100010|34101|Senior School Uttara Fee collection (FD)|Income|Ledger|NULL|34000|34100||NULL|NULL|NULL|FD
+100010|34102|Junior School Uttara Fee collection (FD)|Income|Ledger|NULL|34000|34100||NULL|NULL|NULL|FD
+100010|34103|Middle School Gulshan Fee collection (FD)|Income|Ledger|NULL|34000|34100||NULL|NULL|NULL|FD
+100010|34104|Senior School Gulshan Fee collection (FD)|Income|Ledger|NULL|34000|34100||NULL|NULL|NULL|FD
+100010|34105|Junior School Gulshan Fee collection (FD)|Income|Ledger|NULL|34000|34100||NULL|NULL|NULL|FD
+100010|41001|Salary & Benefits|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41002|Office Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41003|Legal & Professional Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41004|Occupancy Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41005|Employee Travel Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41006|Fuel Charge|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41007|Magazine, Publicity & Promotional Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41008|Annual Program Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41009|Licenses & Taxes|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41010|Interest Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|41011|Other Financial Expenses|Expenditure|Ledger|NULL|41000|||NULL|NULL|NULL|RR
+100010|42001|Office and Administrative Expenses|Expenditure|Ledger|NULL|42000|||NULL|NULL|NULL|RR
+100010|42101|Depreciation Expenses|Expenditure|Ledger|NULL|42000|42100||NULL|NULL|NULL|RR
+100010|42102|Tax Expenses|Expenditure|Ledger|NULL|42000|42100||NULL|NULL|NULL|RR
+100010|42103|IT Support Expenses|Expenditure|Ledger|NULL|42000|42100||NULL|NULL|NULL|RR
+100010|42104|Training Expenses|Expenditure|Ledger|NULL|42000|42100||NULL|NULL|NULL|RR
+100010|42105|Other Expenses|Expenditure|Ledger|NULL|42000|42100||NULL|NULL|NULL|RR
+100010|43001|Books Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43002|Stationary Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43003|Food & Beverage Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43004|T-Shirt Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43005|Uniform Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43006|General Purchase|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43007|Entertainment Expense|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43008|Miscellaneous Expenses|Expenditure|Ledger|NULL|43000|||NULL|NULL|NULL|IR
+100010|43009|Madam's Expense|Asset|Ledger|NULL||||NULL|NULL|NULL|IR

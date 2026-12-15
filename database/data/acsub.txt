@@ -1,0 +1,464 @@
+zid|xacc|xsub|xdesc|xtypeobj
+---|----|----|-----|--------
+100010|12001|0002|Advance to Staff against Salary|
+100010|12001|0004|Advance House Rent|
+100010|12001|0005|Advance to Suppliers|
+100010|12001|0006|Advance to Others|
+100010|12001|0007|Advance to Employees others|
+100010|12001|0008|Insurance Premium|
+100010|12008|0001|BRAC Bank Ltd (150120033216001)|
+100010|12008|0002|BRAC Bank Ltd (1501200130320002)|
+100010|12008|0003|BRAC Bank Ltd (1501201702853001)|
+100010|12008|0004|BRAC Bank Ltd (1501200130320001)|
+100010|12008|0005|BRAC Bank Ltd (150180041390)|
+100010|12008|0006|SCB A/C (01-2108496-01)|
+100010|12008|0007|SCB A/C (01-2108496-02)|
+100010|12008|0008|NBL-006733002649|
+100010|12008|0009|NBL- (1067001751755)|
+100010|12008|0010|BRAC Bank Ltd (2001303200003)|
+100010|12009|0001|Md. Harun-Or-Rashid|
+100010|21001|0001|Ms. Lubna Chowdhury|
+100010|21001|0002|Ms. Anika Rahman|
+100010|21001|0003|Mr. Numair Rahman|
+100010|21001|0004|Ms. Talita Chowdhury|
+100010|22003|0001|Accumulated Depreciation|
+100010|23002|0001|Loan From Other Bank / NBFIs|
+100010|23003|0001|Salary and Allowance Payable|
+100010|23003|0002|Office Rent Payable|
+100010|23003|0003|Internet Bill Payable|
+100010|23003|0004|Interest Payable|
+100010|23003|0005|Electricity, Gas and Water Bill Payable|
+100010|23003|0006|Business Promotional expense bill payable|
+100010|23003|0007|Office maintenance bill payable|
+100010|23003|0008|Audit fees payable|
+100010|23003|0009|Telephone and fax bill payable|
+100010|23003|0010|Newspaper and periodicals bill payable|
+100010|23003|0011|Generator Fuel & Lubricants bill payable|
+100010|23003|0012|Overtime payable|
+100010|23003|0013|Vat payable|
+100010|23003|0014|Professional consultancy fees payable|
+100010|23003|0015|Subscription payable|
+100010|23003|0016|Ansar salary payable|
+100010|23003|0017|Security guard Salary payable|
+100010|23003|0018|Ayah, Bua & Driver salary payable|
+100010|23003|0019|Software maintenance payable|
+100010|23005|0001|TDS on Teacher and staff salary|
+100010|23005|0002|TDS on Consultant fee|
+100010|23005|0003|TDS on Contractor|
+100010|23005|0004|TDS on House Rent|
+100010|23005|0005|TDS on Software maintenance|
+100010|23005|0006|TDS on Suppliers|
+100010|23005|0007|TDS on Security Services|
+100010|23005|0008|TDS on Purchase|
+100010|23006|0001|Floor VAT Payable|
+100010|23006|0002|Contractor VAT Payable|
+100010|23006|0003|Audit VAT Payable|
+100010|23006|0004|Purchase VAT Payable|
+100010|23006|0005|Consultancy VAT Payable|
+100010|23006|0006|Suppliers VAT Payable|
+100010|23006|0007|Securities VAT Payable|
+100010|23008|0001|Security Deposit Liabilities|
+100010|23008|0002|Withholding Tax Liabilities|
+100010|23008|0003|Security Deposit Liability|
+100010|23009|0001|National Bank Ltd. A/C#0067-38001225|
+100010|23010|0001|Senior School Uttara|
+100010|23010|0002|Junior School Uttara|
+100010|23010|0003|Middle School Gulshan|
+100010|23010|0004|Senior School Gulshan|
+100010|23010|0005|Junior School Gulshan|
+100010|23011|0001|Senior School Uttara|
+100010|23011|0002|Junior School Uttara|
+100010|23011|0003|Middle School Gulshan|
+100010|23011|0004|Senior School Gulshan|
+100010|23011|0005|Junior School Gulshan|
+100010|23011|0006|Total Security Payable|
+100010|23101|0001|Admission Fee|
+100010|23101|0002|Annual Fee|
+100010|23101|0003|Term Fee|
+100010|23101|0004|Late Fee|
+100010|23101|0005|Total Fees|
+100010|23102|0001|Admission Fee|
+100010|23102|0002|Annual Fee|
+100010|23102|0003|Term Fee|
+100010|23102|0004|Late Fee|
+100010|23102|0005|Total Fees|
+100010|23103|0001|Admission Fee|
+100010|23103|0002|Annual Fee|
+100010|23103|0003|Term Fee|
+100010|23103|0004|Late Fee|
+100010|23103|0005|Total Fees|
+100010|23104|0001|Admission Fee|
+100010|23104|0002|Annual Fee|
+100010|23104|0003|Term Fee|
+100010|23104|0004|Late Fee|
+100010|23104|0005|Total Fees|
+100010|23105|0001|Admission Fee|
+100010|23105|0002|Annual Fee|
+100010|23105|0003|Term Fee|
+100010|23105|0004|Late Fee|
+100010|23105|0005|Total Fees|
+100010|23106|0001|Admission Fee|
+100010|23106|0002|Annual Fee|
+100010|23106|0003|Term Fee|
+100010|23106|0004|Late Fee|
+100010|23106|0005|Total Fees|
+100010|23107|0001|Admission Fee|
+100010|23107|0002|Annual Fee|
+100010|23107|0003|Term Fee|
+100010|23107|0004|Late Fee|
+100010|23107|0005|Total Fees|
+100010|23108|0001|Admission Fee|
+100010|23108|0002|Annual Fee|
+100010|23108|0003|Term Fee|
+100010|23108|0004|Late Fee|
+100010|23108|0005|Total Fees|
+100010|24004|0001|Senior School Uttara|
+100010|24004|0002|Junior School Uttara|
+100010|24004|0003|Middle School Gulshan|
+100010|24004|0004|Senior School Gulshan|
+100010|24004|0005|Junior School Gulshan|
+100010|24004|0006|Total Security Payable|
+100010|24005|0001|Senior School Uttara|
+100010|24005|0002|Junior School Uttara|
+100010|24005|0003|Middle School Gulshan|
+100010|24005|0004|Senior School Gulshan|
+100010|24005|0005|Junior School Gulshan|
+100010|24005|0006|Total VAT payable|
+100010|24401|0001|Admission Fee|
+100010|24401|0002|Annual Fee|
+100010|24401|0003|Term Fee|
+100010|24401|0004|Late Fee|
+100010|24401|0005|Total Fees|
+100010|24402|0001|Admission Fee|
+100010|24402|0002|Annual Fee|
+100010|24402|0003|Term Fee|
+100010|24402|0004|Late Fee|
+100010|24402|0005|Total Fees|
+100010|24403|0001|Admission Fee|
+100010|24403|0002|Annual Fee|
+100010|24403|0003|Term Fee|
+100010|24403|0004|Late Fee|
+100010|24403|0005|Total Fees|
+100010|24404|0001|Admission Fee|
+100010|24404|0002|Annual Fee|
+100010|24404|0003|Term Fee|
+100010|24404|0004|Late Fee|
+100010|24404|0005|Total Fees|
+100010|24405|0001|Admission Fee|
+100010|24405|0002|Annual Fee|
+100010|24405|0003|Term Fee|
+100010|24405|0004|Late Fee|
+100010|24405|0005|Total Fees|
+100010|24406|0001|Admission Fee|
+100010|24406|0002|Annual Fee|
+100010|24406|0003|Term Fee|
+100010|24406|0004|Late Fee|
+100010|24406|0005|Total Fees|
+100010|24407|0001|Admission Fee|
+100010|24407|0002|Annual Fee|
+100010|24407|0003|Term Fee|
+100010|24407|0004|Late Fee|
+100010|24407|0005|Total Fees|
+100010|24408|0001|Admission Fee|
+100010|24408|0002|Annual Fee|
+100010|24408|0003|Term Fee|
+100010|24408|0004|Late Fee|
+100010|24408|0005|Total Fees|
+100010|28002|0001|Senior Section Uttara|
+100010|28002|0002|Junior Section Uttara|
+100010|28002|0003|Middle Section Gulshan|
+100010|28002|0004|Senior Section Gulshan|
+100010|28002|0005|Junior Section Gulshan|
+100010|31101|0001|Admission Fee|
+100010|31101|0002|Annual Fee|
+100010|31101|0003|Term Fee|
+100010|31101|0004|Late Fee|
+100010|31101|0005|Total Fees|
+100010|31101|0006|Other Fees Collection|
+100010|31102|0001|Admission Fee|
+100010|31102|0002|Annual Fee|
+100010|31102|0003|Term Fee|
+100010|31102|0004|Late Fee|
+100010|31102|0005|Total Fees|
+100010|31102|0006|Other Fees Collection|
+100010|31103|0001|Admission Fee|
+100010|31103|0002|Annual Fee|
+100010|31103|0003|Term Fee|
+100010|31103|0004|Late Fee|
+100010|31103|0005|Total Fees|
+100010|31103|0006|Other Fees Collection|
+100010|31104|0001|Admission Fee|
+100010|31104|0002|Annual Fee|
+100010|31104|0003|Term Fee|
+100010|31104|0004|Late Fee|
+100010|31104|0005|Total Fees|
+100010|31104|0006|Other Fees Collection|
+100010|31105|0001|Admission Fee|
+100010|31105|0002|Annual Fee|
+100010|31105|0003|Term Fee|
+100010|31105|0004|Late Fee|
+100010|31105|0005|Total Fees|
+100010|31105|0006|Other Fees Collection|
+100010|31106|0001|Admission Fee|
+100010|31106|0002|Annual Fee|
+100010|31106|0003|Term Fee|
+100010|31106|0004|Late Fee|
+100010|31106|0005|Total Fees|
+100010|31107|0001|Admission Fee|
+100010|31107|0002|Annual Fee|
+100010|31107|0003|Term Fee|
+100010|31107|0004|Late Fee|
+100010|31107|0005|Total Fees|
+100010|31108|0001|Admission Fee|
+100010|31108|0002|Annual Fee|
+100010|31108|0003|Term Fee|
+100010|31108|0004|Late Fee|
+100010|31108|0005|Total Fees|
+100010|32002|0001|Interest Income from Bank|
+100010|32002|0002|Interest Income from Other Investment|
+100010|32003|0001|Rental Income|
+100010|32003|0002|Gain on Disposal of Property & Equipment|
+100010|32003|0003|Other Non Operating Income|
+100010|33101|0001|Admission Fee|
+100010|33101|0002|Annual Fee|
+100010|33101|0003|Term Fee|
+100010|33101|0004|Late Fee|
+100010|33101|0005|Total Fees|
+100010|33101|0006|Other Fees Collection|
+100010|33102|0001|Admission Fee|
+100010|33102|0002|Annual Fee|
+100010|33102|0003|Term Fee|
+100010|33102|0004|Late Fee|
+100010|33102|0005|Total Fees|
+100010|33102|0006|Other Fees Collection|
+100010|33103|0001|Admission Fee|
+100010|33103|0002|Annual Fee|
+100010|33103|0003|Term Fee|
+100010|33103|0004|Late Fee|
+100010|33103|0005|Total Fees|
+100010|33103|0006|Other Fees Collection|
+100010|33104|0001|Admission Fee|
+100010|33104|0002|Annual Fee|
+100010|33104|0003|Term Fee|
+100010|33104|0004|Late Fee|
+100010|33104|0005|Total Fees|
+100010|33104|0006|Other Fees Collection|
+100010|33105|0001|Admission Fee|
+100010|33105|0002|Annual Fee|
+100010|33105|0003|Term Fee|
+100010|33105|0004|Late Fee|
+100010|33105|0005|Total Fees|
+100010|33105|0006|Other Fees Collection|
+100010|33106|0001|Admission Fee|
+100010|33106|0002|Annual Fee|
+100010|33106|0003|Term Fee|
+100010|33106|0004|Late Fee|
+100010|33106|0005|Total Fees|
+100010|33106|0006|Other Fees Collection|
+100010|33107|0001|Admission Fee|
+100010|33107|0002|Annual Fee|
+100010|33107|0003|Term Fee|
+100010|33107|0004|Late Fee|
+100010|33107|0005|Total Fees|
+100010|33107|0006|Other Fees Collection|
+100010|33108|0001|Admission Fee|
+100010|33108|0002|Annual Fee|
+100010|33108|0003|Term Fee|
+100010|33108|0004|Late Fee|
+100010|33108|0005|Total Fees|
+100010|33108|0006|Other Fees Collection|
+100010|33201|0001|Book Sales|
+100010|33201|0002|Stationary Sales|
+100010|33201|0003|T-Shirt Sales|
+100010|33201|0004|Exam Fees|
+100010|33201|0005|Food & Beverage Sales|
+100010|33201|0006|Uniform Sales|
+100010|34101|0001|Admission Fee|
+100010|34101|0002|Annual Fee|
+100010|34101|0003|Term Fee|
+100010|34101|0004|Late Fee|
+100010|34101|0005|Total Fees|
+100010|34101|0006|Other Fees Collection|
+100010|34102|0001|Admission Fee|
+100010|34102|0002|Annual Fee|
+100010|34102|0003|Term Fee|
+100010|34102|0004|Late Fee|
+100010|34102|0005|Total Fees|
+100010|34102|0006|Other Fees Collection|
+100010|34103|0001|Admission Fee|
+100010|34103|0002|Annual Fee|
+100010|34103|0003|Term Fee|
+100010|34103|0004|Late Fee|
+100010|34103|0005|Total Fees|
+100010|34103|0006|Other Fees Collection|
+100010|34104|0001|Admission Fee|
+100010|34104|0002|Annual Fee|
+100010|34104|0003|Term Fee|
+100010|34104|0004|Late Fee|
+100010|34104|0005|Total Fees|
+100010|34104|0006|Other Fees Collection|
+100010|34105|0001|Admission Fee|
+100010|34105|0002|Annual Fee|
+100010|34105|0003|Term Fee|
+100010|34105|0004|Late Fee|
+100010|34105|0005|Total Fees|
+100010|34105|0006|Other Fees Collection|
+100010|34106|0001|Admission Fee|
+100010|34106|0002|Annual Fee|
+100010|34106|0003|Term Fee|
+100010|34106|0004|Late Fee|
+100010|34106|0005|Total Fees|
+100010|34106|0006|Other Fees Collection|
+100010|34107|0001|Admission Fee|
+100010|34107|0002|Annual Fee|
+100010|34107|0003|Term Fee|
+100010|34107|0004|Late Fee|
+100010|34107|0005|Total Fees|
+100010|34107|0006|Other Fees Collection|
+100010|34108|0001|Admission Fee|
+100010|34108|0002|Annual Fee|
+100010|34108|0003|Term Fee|
+100010|34108|0004|Late Fee|
+100010|34108|0005|Total Fees|
+100010|34108|0006|Other Fees Collection|
+100010|41001|0001|MD's Remuneration|
+100010|41001|0002|Teachers'Salaries|
+100010|41001|0003|Teachers'Bonus|
+100010|41001|0004|Staff Salaries|
+100010|41001|0005|Staff Bonus|
+100010|41001|0007|Security Guard Salary|
+100010|41001|0008|Ansar Salary|
+100010|41001|0009|Overtime|
+100010|41001|0010|Ayah, Bua & Driver salaries|
+100010|41001|0011|Ayah, Bua & Driver Bonus|
+100010|41001|0012|Electrician & Gardener Salary|
+100010|41001|0013|Trainers Honouriam|
+100010|41001|0014|Director of Communication|
+100010|41001|0015|Field Rent (Anika Rahman)|
+100010|41001|0016|Field Rent (Talita Choudhury)|
+100010|41002|0001|Office Suppliers|
+100010|41002|0002|Telephone and fax bill|
+100010|41002|0003|Postage & Delivery|
+100010|41002|0004|Internet Expense|
+100010|41002|0005|Printing & Stationary|
+100010|41002|0006|Insurance Expenses|
+100010|41002|0007|Other Office Expenses|
+100010|41002|0008|Vehicle Maintenance|
+100010|41002|0009|Water Bill|
+100010|41002|0010|Entertainment|
+100010|41002|0011|Recruitment & Reallocation Expenses|
+100010|41002|0012|Laboratory Expenses|
+100010|41002|0013|Dacoration Expenses|
+100010|41002|0014|Examination Expenses|
+100010|41002|0015|Medical Expenses|
+100010|41002|0016|Repair & Maintenance|
+100010|41002|0017|Cleaning Service|
+100010|41002|0018|Mobile Bill|
+100010|41002|0019|Shifting Expense|
+100010|41002|0020|Student Security Refund|
+100010|41002|0021|Teacher Security Refund|
+100010|41002|0022|Admission Reference|
+100010|41002|0023|Office Pet|
+100010|41003|0001|Professional consultancy fees|
+100010|41003|0002|Auditing fees|
+100010|41003|0003|Legal Fees|
+100010|41004|0001|House Rent Expenses|
+100010|41004|0002|Gas Bill|
+100010|41004|0003|Electricity Bill|
+100010|41004|0004|WASA Bill|
+100010|41004|0005|General Maintenance|
+100010|41004|0006|Cleaning Expenses|
+100010|41004|0007|Service Expenses|
+100010|41004|0008|Internet Bill Expenses|
+100010|41004|0009|Newspaper Bill|
+100010|41004|0010|Club Bill|
+100010|41005|0001|Local Transport Expenses|
+100010|41005|0002|Taxi / CNG Expenses|
+100010|41005|0003|Travel Expenses-Abroad|
+100010|41005|0004|BRTC Service|
+100010|41006|0001|Fuel-Car|
+100010|41006|0002|Fuel-Generator|
+100010|41006|0003|Fuel-Anser|
+100010|41006|0004|Fuel-Bus|
+100010|41006|0005|Fuel-Grass Machine|
+100010|41007|0001|Poster|
+100010|41007|0002|Advertisement|
+100010|41007|0003|Publication Expenses|
+100010|41007|0004|Books & Magazine Expenses|
+100010|41007|0005|Other Promotional Cost|
+100010|41008|0001|Annual Program Ex|
+100010|41008|0002|Cultural Program Expenses|
+100010|41008|0003|Sports & Game Expenses|
+100010|41008|0004|Sports Instrument|
+100010|41008|0005|Annual Picnic|
+100010|41009|0001|Business Licenses|
+100010|41009|0002|Property Tax|
+100010|41009|0003|Municipal Tax|
+100010|41009|0004|Registration, Fitness & Stamp Duty|
+100010|41009|0005|Other indirect & Miscellaneous Taxes|
+100010|41009|0006|Income Tax|
+100010|41009|0007|Vat Payment|
+100010|41009|0008|Monthly TDS Payment|
+100010|41009|0009|Monthly VAT Payment|
+100010|41010|0001|Interest Expenses on long term Loan|
+100010|41010|0002|Interest Expenses on short term Loan|
+100010|41011|0001|Bank Charges|
+100010|41011|0002|Fees & Bank Commission|
+100010|41011|0003|Other Financ|
+100010|42101|0001|Depreciation on Building|
+100010|42101|0002|Depreciation on Equipments|
+100010|42101|0003|Depreciation on Furniture & Fixture|
+100010|42101|0004|Depreciation on Vehicles|
+100010|42101|0005|Depreciation on Electrical & Electrical Device|
+100010|42101|0006|Depreciation on Computer & Peripherals|
+100010|42101|0007|Depreciation on Electric Generator|
+100010|42101|0008|Depreciation on Gas & Water Line|
+100010|42101|0009|Depreciation on Software|
+100010|42101|0010|Depreciation on Telephone|
+100010|42101|0011|Depreciation on Solar Power System|
+100010|42101|0012|Depreciation on Printer|
+100010|42101|0013|Depreciation on Boundary Wall|
+100010|42101|0014|Depreciation on Laboratory equipment|
+100010|42101|0015|Depreciation on Air Conditioner|
+100010|42102|0001|Income Tax Expenses|
+100010|42102|0002|Deferred Tax Expenses|
+100010|42103|0001|Vendor Service for Hardware & Network|
+100010|42103|0002|Software Development & Purchase|
+100010|42103|0003|Software Maintenance Cost|
+100010|42103|0004|Software License Fees|
+100010|42103|0005|Computer Accessories|
+100010|42104|0001|Teachers & Student Supplies|
+100010|42104|0002|Books Expenses|
+100010|42104|0003|Program Supplies|
+100010|42104|0004|Training Materials|
+100010|42104|0005|Floor Mat|
+100010|42104|0006|Training Refreshment|
+100010|42105|0001|Student Uniform Expenses|
+100010|42105|0002|Subscription & Donation|
+100010|42105|0003|Miscellaneous Expenses|
+100010|42105|0004|Staff Uniform Expenses|
+100010|42105|0005|Miscellaneous Losses|
+100010|43009|0001|Repair & Maintenance Expenses|
+100010|43009|0002|Travelling Expenses|
+100010|43009|0003|Household Expenses|
+100010|43009|0004|Other Expenses|
+100010|43009|0005|Printing & Stationary Expenses|
+100010|43009|0006|Entertainement Expenses|
+100010|43009|0007|Mobile Bill Expenses|
+100010|43009|0008|Internet Bill Expenses|
+100010|43009|0009|Fuel Expenses|
+100010|43009|0010|Medical Expenses|
+100010|43009|0011|Service Charge|
+100010|43009|0012|Entertainment|
+100010|43009|0013|Postage & Delivery|
+100010|43009|0014|Cleaning Expenses|
+100010|43009|0015|Vehicle Maintenance Cost|
+100010|43009|0016|Income Tax Madam|
+100010|43009|0017|Club Bill|
+100010|43009|0018|Salary-Director Operations|
+100010|43009|0019|Legal Fee (IR)|
+100010|43009|0020|House rent (IR)|
+100010|43009|0021|Student Security Refund (IR)|
+100010|43009|0022|Bazar Expenditure (IR)|
+100010|43009|0023|Land tax|
+100010|43009|0024|Scholarship Expense|
