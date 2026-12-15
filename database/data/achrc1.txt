@@ -1,0 +1,18 @@
+zid|xhrc1|xdesc
+---|-----|-----
+100010|11000|Non Current Asset
+100010|12000|Current Asset
+100010|13000|Current Asset (IR)
+100010|14000|Current Asset (FD)
+100010|21000|Equity
+100010|22000|Long Term Liabilities
+100010|23000|Current Liabilities
+100010|24000|Liabilities (IR)
+100010|28000|Liabilities (FD)
+100010|31000|Operating Income
+100010|32000|Non Operating Income
+100010|33000|Income (IR)
+100010|34000|Income (FD)
+100010|41000|Operating Expenses
+100010|42000|Non Operating Expenses
+100010|43000|Expenses (IR)

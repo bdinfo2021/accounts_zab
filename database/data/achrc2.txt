@@ -1,0 +1,12 @@
+zid|xhrc1|xhrc2|xdesc
+---|-----|-----|-----
+100010|11000|11100|Property, Plant and Equipment
+100010|11000|11200|Investment
+100010|11000|11300|Intangible Asset
+100010|23000|23100|Advance Fee Collection
+100010|24000|24400|Advance Fee Collection (IR)
+100010|31000|31100|Student Fees Collection
+100010|33000|33100|Student Fees Collection(IR)
+100010|33000|33200|Other Income (IR)
+100010|34000|34100|Student Fees Collection(FD)
+100010|42000|42100|Office and Administrative Expenses
